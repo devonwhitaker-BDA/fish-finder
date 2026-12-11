@@ -1,0 +1,9 @@
+{
+  "zone": 1,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-1",
+  "entries": [],
+  "errors": [
+    "The 2026 Zone 1 page has no \"Species exceptions\", \"Waterbody exceptions\" or \"Fish sanctuaries\" sections (verified with full-content and targeted excerpt fetches; the page goes from \"Zone-wide seasons and limits\" straight to the footer and, unlike other zones, has no sentence referring to exceptions). Zone 1 general information notes: only one barbless hook may be used and live fish may not be used as bait (zone-wide, not an exception)."
+  ]
+}

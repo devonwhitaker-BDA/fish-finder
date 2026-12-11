@@ -1,0 +1,122 @@
+{
+  "zone": 12,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-12",
+  "entries": [
+    {
+      "section": "species",
+      "waterbody": "Ottawa River - below Carillon Dam to Pointe Fortune",
+      "names": [
+        "Ottawa River"
+      ],
+      "rules": [
+        {
+          "text": "American shad - Season: open all year",
+          "species": [
+            "other"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "American shad - Limits: S-5 and C-2",
+          "species": [
+            "other"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lac des Chats (Ottawa River), - Madawaska River and Mississippi River - including waters of the Madawaska River downstream from the Arnprior Generating Station, Ottawa River from Dochart Creek to the lighthouse (45°27′03″N, 76°21′02″W) and then east following the inter-provincial boundary to the south end of the CNR bridge at Lavergne Point (West Carleton Township), and the Mississippi River downstream from the Generating Station at the town of Galetta",
+      "names": [
+        "Lac des Chats",
+        "Madawaska River",
+        "Mississippi River",
+        "Ottawa River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Thursday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Thursday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lake Timiskaming (Ottawa River) - Harris Township, Sutton Bay",
+      "names": [
+        "Lake Timiskaming",
+        "Sutton Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 15 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 15 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lac la Cave (Ottawa River) - from the Lake Timiskaming dam downstream to a line drawn due east from the southernmost point of land at the mouth of Fournier Creek in Poitras Township",
+      "names": [
+        "Lac la Cave"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Ottawa River - between the Quebec Carillon Power House and Pointe Fortune",
+      "names": [
+        "Ottawa River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to Thursday before second Friday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to Thursday before second Friday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Muskrat River - Renfrew County, from Highway 17 downstream through the City of Pembroke to its confluence with the Ottawa River",
+      "names": [
+        "Muskrat River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to Friday before third Saturday in May"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,210 @@
+{
+  "zone": 3,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-3",
+  "entries": [
+    {
+      "section": "species",
+      "waterbody": "Pelican Lake (49°54′41″ N, 84°08′09″ W)",
+      "names": [
+        "Pelican Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Scaup Lake (50°01′58″ N, 84°09′01″ W)",
+      "names": [
+        "Scaup Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Brave Lake (49°51′15″ N, 84°20′43″ W)",
+      "names": [
+        "Brave Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Swallow Lake (49°55′14″ N, 84°08′11″ W)",
+      "names": [
+        "Swallow Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "French Creek - Hanlan Township, from its outflow at French Lake to the area between Hanlan and Wolverine lakes from Lot 13, Concession 10 to Lot 16, Concession 11 (known locally as Hanlan Narrows) and Ryland Creek from its outflow at French Lake to its intersection with the Concession 7 road",
+      "names": [
+        "French Creek",
+        "Hanlan Narrows",
+        "Ryland Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Fushimi Lake, Valentine River and Hanlan Lake – The embayment of Fushimi Lake northeast of the narrows (49°49'44\" N, 83°52'20\" W), the Valentine River, and the northwest embayment of Hanlan Lake at the mouth of the Valentine River (49°50'39\" N, 83°49'49\" W)",
+      "names": [
+        "Fushimi Lake",
+        "Valentine River",
+        "Hanlan Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Holland Lake and Holland Creek - Stoddart Township",
+      "names": [
+        "Holland Lake",
+        "Holland Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Pivabiska River - lying between its outflow from Pivabiska Lake in Lot 28, Concession 12 (Casgrain Township) downstream to the point where it intersects 49°52′ N (Ritchie Township)",
+      "names": [
+        "Pivabiska River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Sainte Therese Creek - from its mouth at Lac Sainte Therese upstream to the point where it crosses the south boundary of Lot 26, Concession 7 (Casgrain Township) and the unnamed tributary lying between Sainte Therese Creek and Highway 583 in Lots 25 and 26, Concession 8",
+      "names": [
+        "Sainte Therese Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Stoddart Creek - Stoddart Township, between Stoddart Lake and the Valentine River",
+      "names": [
+        "Stoddart Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Valentine River - from Wolverine Lake to Pivabiska Lake",
+      "names": [
+        "Valentine River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Zone 3 has no \"Waterbody exceptions\" section on the 2026 page (the page itself says zone-wide rules apply except for species exceptions and fish sanctuaries)."
+  ]
+}

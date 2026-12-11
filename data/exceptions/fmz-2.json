@@ -1,0 +1,527 @@
+{
+  "zone": 2,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-2",
+  "entries": [
+    {
+      "section": "species",
+      "waterbody": "Blue Lake (50°20′04″ N, 88°56′56″ W)",
+      "names": [
+        "Blue Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limits",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Johnny Lake (50°17′35″ N, 87°02′52″ W)",
+      "names": [
+        "Johnny Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limits",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Secret Lake (50°18′53″ N, 88°58′29″ W)",
+      "names": [
+        "Secret Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limits",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake (Whiz Lake) (51°38′11″ N, 89°58′01″ W)",
+      "names": [
+        "Whiz Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limits",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All waters located within the portion of Zone 2 from the Ontario/Manitoba interprovincial boundary east along the line of 52°35′ N latitude, to the intersection with 93°50′ W longitude, thence south to the intersection with 52°10′ N latitude, thence east to the intersection with 92°10′ W longitude, thence south to the Zone 2 boundary, including all of the waters within Woodland Caribou Provincial Park; thence in a westerly direction to the Ontario/Manitoba interprovincial boundary, thence northerly to the intersection with 52°35′ N latitude.",
+      "names": [],
+      "rules": [
+        {
+          "text": "Lake sturgeon - Season: closed all year",
+          "species": [
+            "lake_sturgeon"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All waters in Zone 2 draining into Lake Nipigon including the Little Jackfish River beginning at the hydro control dam at Mojikit Lake.",
+      "names": [
+        "Little Jackfish River"
+      ],
+      "rules": [
+        {
+          "text": "Lake sturgeon - Season: closed all year",
+          "species": [
+            "lake_sturgeon"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Faircloth Lake (Greytrout Lake) (51°09′20″ N, 88°11′24″ W)",
+      "names": [
+        "Faircloth Lake",
+        "Greytrout Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-1 and C-0",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Merpaw Lake (51°38′53″ N, 88°58′13″ W)",
+      "names": [
+        "Merpaw Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-1 and C-0",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Echoing Lake (54°31'14\" N, 92°14'24\" W)",
+      "names": [
+        "Echoing Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-1 in one day and possession limit of two, not more than one greater than 65 centimetres and C-1; any size",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Gordon Reid Lake (South Lake, I-100 Lake) (51°01′14″ N, 88°02′37″ W)",
+      "names": [
+        "Gordon Reid Lake",
+        "South Lake",
+        "I-100 Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-2 and C-1; not more than one greater than 56 centimetres",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Luella Lake (51°11′20″ N, 88°42′26″ W)",
+      "names": [
+        "Luella Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-2 and C-1; not more than one greater than 56 centimetres",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Opichuan Lake (51°14′46″ N, 87°46′14″ W)",
+      "names": [
+        "Opichuan Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-2 and C-1; not more than one greater than 56 centimetres",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "O’Sullivan Lake (50°25′00″ N, 87°03′00″ W)",
+      "names": [
+        "O’Sullivan Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-2 and C-1; not more than one greater than 56 centimetres",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Superb Lake (50°30′55″ N, 86°58′21″ W)",
+      "names": [
+        "Superb Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-2 and C-1; not more than one greater than 56 centimetres",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Troutfly Lake (51°41′59″ N, 88°53′22″ W)",
+      "names": [
+        "Troutfly Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Limits: S-2 and C-1; not more than one greater than 56 centimetres",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little Jackfish River - downstream from and including the first rapids upstream of the Pikitigushi Road Bridge to the centre line of the CN railway bridge",
+      "names": [
+        "Little Jackfish River"
+      ],
+      "rules": [
+        {
+          "text": "Walleye and sauger combined - Season: January 1 to April 14 and June 10 to December 31",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "January 1 to April 14 and June 10 to December 31"
+        },
+        {
+          "text": "Walleye and sauger combined - Limits: S-2 and C-2; not more than one greater than 46 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake St. Joseph (51°03'13\" N, 90°49'37\" W)",
+      "names": [
+        "Lake St. Joseph",
+        "Twiname Bay"
+      ],
+      "rules": [
+        {
+          "text": "Only one barbless hook may be used",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Non-Canadian residents require a special tag which is available at no charge from the Lake St. Joseph tourist operators",
+          "species": [
+            "all"
+          ],
+          "type": "other",
+          "dates": null
+        },
+        {
+          "text": "Fish sanctuary - no fishing from March 1 to June 14 in the following areas: Twiname Bay east of a line beginning at the north shore at 51°09′10″ N, 90°27′10″ W, southeast to 51°08′54″ N, 90°25′52″ W and south to 51°08′30″ N, 90°25′35″ W",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Opapimiskan Lake (52°37′39″ N, 90°24′27″ W)",
+      "names": [
+        "Opapimiskan Lake"
+      ],
+      "rules": [
+        {
+          "text": "All species: S-0 and C-0",
+          "species": [
+            "all"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Sydney Lake area - North Kenora Pilot Project area - waters south and east of Kilburn Lake (50°43'05\" N, 94°28'28\" W) in Zone 2, including Sydney (50°39'41\" N, 94°26'10\" W), Rowdy (50°33'28\" N, 94°28'33\" W) and Leano Lake (50°47'10\" N, 94°26'39\" W) lakes",
+      "names": [
+        "Sydney Lake",
+        "Rowdy Lake",
+        "Leano Lake"
+      ],
+      "rules": [
+        {
+          "text": "Species based regulations for all non-Canadian anglers: lake trout - S-1 and C-1",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Species based regulations for all non-Canadian anglers: lake whitefish - S-6 and C-6",
+          "species": [
+            "lake_whitefish"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Species based regulations for all non-Canadian anglers: largemouth and smallmouth bass combined - S-1 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31",
+          "species": [
+            "largemouth_bass",
+            "smallmouth_bass"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Species based regulations for all non-Canadian anglers: muskellunge - S-0 and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Species based regulations for all non-Canadian anglers: northern pike - S-2 and C-2; none between 70-90 centimetres, not more than one greater than 90 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Species based regulations for all non-Canadian anglers: walleye and sauger combined - S-2 and C-2; not more than one greater than 46 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Species based regulations for all non-Canadian anglers: yellow perch - S-25 and C-25",
+          "species": [
+            "yellow_perch"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Zeemel Lake - including the Paseminon River upstream to 300 metres above the Musselwhite Mine Road",
+      "names": [
+        "Zeemel Lake",
+        "Paseminon River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Kawashkagama River - from Abamasagi Lake to 100 metres above Albert Falls",
+      "names": [
+        "Kawashkagama River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Upper Twin Lake - Pete’s Bay, beginning at the intersection of Shamokan Creek and the Rail Line Road continuing downstream to include all of Pete’s Bay of Upper Twin Lake",
+      "names": [
+        "Upper Twin Lake",
+        "Pete’s Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Esnagami River - from the northern boundary of Esnagami Township (50°21′36″ N, 86°46′45″ W) downstream (north) to the second set of rapids (50°25′20″ N, 86°40′45″ W)",
+      "names": [
+        "Esnagami River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from March 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lake St. Joseph - refer to waterbody exceptions",
+      "names": [
+        "Lake St. Joseph"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from March 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to June 14"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,3907 @@
+{
+  "zone": 6,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-6",
+  "entries": [
+    {
+      "section": "species",
+      "waterbody": "Adrian Lake (48°27′10″ N , 89°48′58″ W )",
+      "names": [
+        "Adrian Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Aldina Lake (48°21′31″ N , 89°58′41″ W )",
+      "names": [
+        "Aldina Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Annette Lake (49°26′06″ N , 89°39′49″ W )",
+      "names": [
+        "Annette Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Bateman Lake (48°30′33″ N , 89°45′17″ W )",
+      "names": [
+        "Bateman Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Bell Lake (48°06′16″ N , 89°42′26″ W )",
+      "names": [
+        "Bell Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Birch Lake (48°10′28″ N , 90°07′18″ W )",
+      "names": [
+        "Birch Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Blake’s Lake (48°56′57″ N , 88°28′11″ W )",
+      "names": [
+        "Blake’s Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Caribou Lake (48°37′23″ N , 88°40′14″ W )",
+      "names": [
+        "Caribou Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Caro Lake (49°06′13″ N , 88°57′50″ W )",
+      "names": [
+        "Caro Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Cavern Lake (48°50′04″ N , 88°39′35″ W )",
+      "names": [
+        "Cavern Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Chub Lake (48°16′54″ N , 89°34′22″ W )",
+      "names": [
+        "Chub Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Deer Lake (49°03′36″ N , 88°20′23″ W )",
+      "names": [
+        "Deer Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Devon Lake (48°09′18″ N , 89°50′45″ W )",
+      "names": [
+        "Devon Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Devonline Lake (48°09′33″ N , 89°50′58″ W )",
+      "names": [
+        "Devonline Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Downy Lake (48°14′23″ N , 89°52′10″ W )",
+      "names": [
+        "Downy Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Duchess Lake (Dutchies Lake) (48°52′26″ N , 88°34′18″ W )",
+      "names": [
+        "Duchess Lake",
+        "Dutchies Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Echo Lake (48°19′30″ N , 89°53′33″ W )",
+      "names": [
+        "Echo Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Elbow Lake (48°10′56″ N , 90°16′23″ W )",
+      "names": [
+        "Elbow Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Fall Lake (48°47′51″ N , 88°38′02″ W )",
+      "names": [
+        "Fall Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Five Minute Lake (48°40′28″ N , 88°48′04″ W )",
+      "names": [
+        "Five Minute Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Float Lake (48°20′37″ N , 89°53′20″ W )",
+      "names": [
+        "Float Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Forrest Lake (48°07′24″ N , 90°15′14″ W )",
+      "names": [
+        "Forrest Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Furcate Lake (48°47′11″ N , 88°45′50″ W )",
+      "names": [
+        "Furcate Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Goddard Lake (49°42′22″ N , 87°43′38″ W )",
+      "names": [
+        "Goddard Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Gold Lake (48°30′05″ N , 89°45′08″ W )",
+      "names": [
+        "Gold Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Golding Lake (48°35′49″ N , 89°14′00″ W )",
+      "names": [
+        "Golding Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Goodmorning Lakes North (48°47'11″ N , 88°42'03″ W )",
+      "names": [
+        "Goodmorning Lakes North"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Goodmorning Lakes South (48°46'41″ N , 88°41'47″ W )",
+      "names": [
+        "Goodmorning Lakes South"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Grande Lake (48°49′09″ N , 88°40′52″ W )",
+      "names": [
+        "Grande Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hans’ Lake (McMaster Lake 79) (49°01′53″ N , 88°35′04″ W )",
+      "names": [
+        "Hans’ Lake",
+        "McMaster Lake 79"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hartington Lake 1 (48°09′04″ N , 89°56′37″ W ) – Hartington Township",
+      "names": [
+        "Hartington Lake 1"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hartington Lake 2 (48°08′32″ N , 89°57′18″ W ) – Hartington Township",
+      "names": [
+        "Hartington Lake 2"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hartington Lake 3 (48°08′49″ N , 89°56′57″ W ) – Hartington Township",
+      "names": [
+        "Hartington Lake 3"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Head Lake (48°16′50″ N , 90°09′30″ W )",
+      "names": [
+        "Head Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Himdick Lake (48°45′22″ N , 88°43′30″ W )",
+      "names": [
+        "Himdick Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Inwood Lake (49°01′10″ N , 90°26′45″ W )",
+      "names": [
+        "Inwood Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Jeff Lake (48°43′14″ N , 88°39′58″ W )",
+      "names": [
+        "Jeff Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Joan Lake (48°06′19″ N , 89°43′38″ W )",
+      "names": [
+        "Joan Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lauries Lakes 1 (48°15′01″ N , 90°16′32″ W )",
+      "names": [
+        "Lauries Lakes 1"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lauries Lake 3 (Larrys Lake 3) (48°14′16″ N , 90°17′18″ W )",
+      "names": [
+        "Lauries Lake 3",
+        "Larrys Lake 3"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lauries Lake 4 (Larrys Lake 4) (48°14′30″ N , 90°17′16″ W )",
+      "names": [
+        "Lauries Lake 4",
+        "Larrys Lake 4"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lismore Lake 1 (48°09′28″ N , 89°56′42″ W )",
+      "names": [
+        "Lismore Lake 1"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lismore Lake 2 (48°09′21″ N , 89°57′06″ W )",
+      "names": [
+        "Lismore Lake 2"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little Addie Lake (48°09′18″ N , 90°25′02″ W )",
+      "names": [
+        "Little Addie Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little Hawkeye Lake (48°40′08″ N , 89°27′40″ W )",
+      "names": [
+        "Little Hawkeye Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little Head Lake (48°16′20″ N , 90°08′21″ W )",
+      "names": [
+        "Little Head Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Liver Lake (48°36′33″ N , 88°56′28″ W )",
+      "names": [
+        "Liver Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lizard Lake (48°14′33″ N , 89°52′23″ W )",
+      "names": [
+        "Lizard Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Loch Muich Lake (48°36′14″ N , 90°20′39″ W )",
+      "names": [
+        "Loch Muich Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lofquist Lake (49°02′18″ N , 88°20′21″ W )",
+      "names": [
+        "Lofquist Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lorne’s Lake (49°03′47″ N , 88°35′57″ W )",
+      "names": [
+        "Lorne’s Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lower Moonshine Lake (48°52′25″ N , 88°35′59″ W )",
+      "names": [
+        "Lower Moonshine Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Malborne Lake (49°11′52″ N , 88°25′15″ W )",
+      "names": [
+        "Malborne Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Male Lake (49°13′11″ N , 88°22′33″ W )",
+      "names": [
+        "Male Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Matson Lake (48°05′48″ N , 89°42′04″ W )",
+      "names": [
+        "Matson Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "McKecknie Lake (48°07′25″ N , 90°14′21″ W )",
+      "names": [
+        "McKecknie Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Middle Moonshine Lake (48°52′39″ N , 88°36′04″ W )",
+      "names": [
+        "Middle Moonshine Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Moonshine Lake (48°52′53″ N , 88°36′12″ W )",
+      "names": [
+        "Moonshine Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Morrison Lake (48°11′09″ N , 89°52′44″ W )",
+      "names": [
+        "Morrison Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Mutt Lake (48°43′25″ N , 88°40′09″ W )",
+      "names": [
+        "Mutt Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "No Good Lake (49°03′00″ N , 88°21′00″ W )",
+      "names": [
+        "No Good Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Nunya Lake (49°28'59″ N , 89°35'27″ W )",
+      "names": [
+        "Nunya Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Paradise Lake (48°40′55″ N , 88°48′20″ W )",
+      "names": [
+        "Paradise Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Peridotite Lake (48°29′34″ N , 89°46′50″ W )",
+      "names": [
+        "Peridotite Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Peter’s Lake (48°57′13″ N , 88°28′58″ W )",
+      "names": [
+        "Peter’s Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Pocket Lake (48°52′19″ N , 88°40′39″ W )",
+      "names": [
+        "Pocket Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Ranger Lake (48°23′16″ N , 89°52′10″ W )",
+      "names": [
+        "Ranger Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Rock Lake (48°11′13″ N , 90°05′29″ W )",
+      "names": [
+        "Rock Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Roll Lake (Lake 19) (48°38′30″ N , 88°57′37″ W )",
+      "names": [
+        "Roll Lake",
+        "Lake 19"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Sand Lake North (48°15′18″ N , 90°14′25″ W )",
+      "names": [
+        "Sand Lake North"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Scott Lake 1 (48°10′51″ N , 90°18′47″ W )",
+      "names": [
+        "Scott Lake 1"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Scott Lake 2 (48°10′41″ N , 90°17′49″ W )",
+      "names": [
+        "Scott Lake 2"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Shale Lake (48°53′36″ N , 88°43′16″ W )",
+      "names": [
+        "Shale Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Shoepac Lake (49°00′50″ N , 88°22′47″ W )",
+      "names": [
+        "Shoepac Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Sitches Lake (48°39′24″ N , 90°38′27″ W )",
+      "names": [
+        "Sitches Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "South Fallingsnow East Lake (48°08′21″ N , 89°47′46″ W )",
+      "names": [
+        "South Fallingsnow East Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "South Fallingsnow West Lake (48°08′33″ N , 89°48′00″ W )",
+      "names": [
+        "South Fallingsnow West Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Stillwater Lake (49°02′07″ N , 88°24′17″ W )",
+      "names": [
+        "Stillwater Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Sunset Lake (48°44′19″ N , 88°40′55″ W )",
+      "names": [
+        "Sunset Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Sunset Lake (48°12′11″ N , 89°56′20″ W )",
+      "names": [
+        "Sunset Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Tear Drop Lake (48°37′17″ N , 90°21′60″ W )",
+      "names": [
+        "Tear Drop Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Ten Minute Lake (48°22′38″ N , 89°52′14″ W )",
+      "names": [
+        "Ten Minute Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Thompson Lake (48°52′52″ N , 88°34′42″ W )",
+      "names": [
+        "Thompson Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Thompson Lake 2 (48°17′37″ N , 89°35′06″ W )",
+      "names": [
+        "Thompson Lake 2"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Thunder Lake (48°29′55″ N , 89°45′55″ W )",
+      "names": [
+        "Thunder Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Tuesday Lake (48°44′15″ N , 89°05′16″ W )",
+      "names": [
+        "Tuesday Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Twin Mountain Lake (48°10′47″ N , 89°49′33″ W )",
+      "names": [
+        "Twin Mountain Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake 9 (49°02′12″ N , 88°28′20″ W )",
+      "names": [
+        "Unnamed Lake 9"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake 19 (49°02′11″ N , 88°26′23″ W )",
+      "names": [
+        "Unnamed Lake 19"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake 20 (49°00′31″ N , 88°28′44″ W )",
+      "names": [
+        "Unnamed Lake 20"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake 21 (49°00′03″ N , 88°28′08″ W )",
+      "names": [
+        "Unnamed Lake 21"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake 22 (48°58′05″ N , 88°32′09″ W )",
+      "names": [
+        "Unnamed Lake 22"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake 34 (49°01′55″ N , 88°25′13″ W )",
+      "names": [
+        "Unnamed Lake 34"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake 39 (48°56′32″ N , 88°25′45″ W )",
+      "names": [
+        "Unnamed Lake 39"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Wasp Lake (48°13′31″ N , 90°11′12″ W )",
+      "names": [
+        "Wasp Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "West Arrow Lake (48°07′35″ N , 90°26′13″ W )",
+      "names": [
+        "West Arrow Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "West Greenhue Lake (48°42′01″ N , 89°27′03″ W )",
+      "names": [
+        "West Greenhue Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "West MacDonald Lake (48°50′16″ N , 88°38′45″ W )",
+      "names": [
+        "West MacDonald Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All tributaries to Lake Superior in Zone 6 described as follows: Current River downstream from the Boulevard Lake Dam (48°27′ N , 89°11′ W )",
+      "names": [
+        "Current River"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All tributaries to Lake Superior in Zone 6 described as follows: Coldwater Creek downstream from Ouimet Canyon Road (48°45′ N , 88°36′ W )",
+      "names": [
+        "Coldwater Creek"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All tributaries to Lake Superior in Zone 6 described as follows: Spring Creek downstream from Dorion Fish Culture Station (48°50′ N , 88°36′ W )",
+      "names": [
+        "Spring Creek"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All tributaries to Lake Superior in Zone 6 described as follows: Wolf River downstream from the lower falls (48°50′58″ N , 88°34′87″ W )",
+      "names": [
+        "Wolf River"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All tributaries to Lake Superior in Zone 6 described as follows: Black Sturgeon River downstream from the dam (48°55′ N , 88°23′ W )",
+      "names": [
+        "Black Sturgeon River"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All tributaries to Lake Superior in Zone 6 described as follows: Nipigon River, entire length including Jessie Lake, Polly Lake and Lake Helen (49°04'20″ N , 88°16'17″ W )",
+      "names": [
+        "Nipigon River",
+        "Jessie Lake",
+        "Polly Lake",
+        "Lake Helen"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "All tributaries to Lake Superior in Zone 6 described as follows: from the Pigeon River to the Nipigon River, all tributaries lying downstream from Highway 61 and Highway 11/17, including Sibley and Black Bay Peninsula and all islands and excluding those listed in the first 6 sub-bullets above",
+      "names": [],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Black Sturgeon Lake (49°19′27″ N , 88°51′34″ W )",
+      "names": [
+        "Black Sturgeon Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Keemle Lake (49°17′00″ N , 88°07′00″ W )",
+      "names": [
+        "Keemle Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Pasha Lake (49°42′00″ N , 87°43′00″ W ) – Walters Township",
+      "names": [
+        "Pasha Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Pass Lake (48°33′45″ N , 88°44′05″ W )",
+      "names": [
+        "Pass Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Shebandowan Lakes (48°38′53″ N , 90°19′22″ W )",
+      "names": [
+        "Shebandowan Lakes",
+        "Upper Shebandowan Lake",
+        "Middle Shebandowan Lake",
+        "Lower Shebandowan Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: closed all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Amanda Lake (49°29′01″ N , 89°34′06″ W )",
+      "names": [
+        "Amanda Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Badger Lake (49°29′48″ N , 89°31′39″ W )",
+      "names": [
+        "Badger Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Danielle Lake (49°29'16″ N , 89°34'38″ W )",
+      "names": [
+        "Danielle Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "D'Arcy Lake (48°35′49″ N , 88°39′38″ W )",
+      "names": [
+        "D'Arcy Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Dayle Lake (49°24′52″ N , 89°41′47″ W )",
+      "names": [
+        "Dayle Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Dennis Lake (49°28'55″ N , 89°35'56″ W )",
+      "names": [
+        "Dennis Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hades Lake (48°44′10″ N , 88°48′58″ W )",
+      "names": [
+        "Hades Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lake 81E (48°13′42″ N , 89°54′17″ W )",
+      "names": [
+        "Lake 81E"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Pothole Lake (48°13′47″ N , 89°53′45″ W )",
+      "names": [
+        "Pothole Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Sandybeach Lake (48°46'42″ N , 88°46'09″ W )",
+      "names": [
+        "Sandybeach Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Uncle Al’s Lake (48°26′32″ N , 89°50′02″ W )",
+      "names": [
+        "Uncle Al’s Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Ursus Lake (48°35'35″ N , 89°01'11″ W )",
+      "names": [
+        "Ursus Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Wednesday Lake (48°44′13″ N , 89°05′47″ W )",
+      "names": [
+        "Wednesday Lake"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-5 and C-2",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Neebing River",
+      "names": [
+        "Neebing River"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow Trout (Additional fishing opportunities) - Limits: S-1; must be greater than 69 centimetres, and C-0",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Black Sturgeon River – downstream from the dam (48°55′ N , 88°23′ W ) to Lake Superior",
+      "names": [
+        "Black Sturgeon River"
+      ],
+      "rules": [
+        {
+          "text": "Walleye - Season: closed all year",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Arrow River",
+      "names": [
+        "Arrow River"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Only barbless hooks may be used",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Brown trout – S-0 and C-0",
+          "species": [
+            "brown_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Brown trout – open from fourth Saturday in April to September 30",
+          "species": [
+            "brown_trout"
+          ],
+          "type": "season",
+          "dates": "fourth Saturday in April to September 30"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Arrow River – between the dam on Arrow Lake (Hardwick Township) and the upstream side of the bridge at Highway 593 (48°06'11″ N , 89°53'08″ W )",
+      "names": [
+        "Arrow River"
+      ],
+      "rules": [
+        {
+          "text": "Only artificial flies may be used",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Arrow River – between the upstream side of the bridge at Highway 593 (48°06'11″ N , 89°53'06″ W ) and its confluence with the Pigeon River in Devon Township",
+      "names": [
+        "Arrow River"
+      ],
+      "rules": [
+        {
+          "text": "Only artificial lures may be used",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Jessie Lake (49°11′19″ N , 88°19′52″ W ) – Purdom Township",
+      "names": [
+        "Jessie Lake"
+      ],
+      "rules": [
+        {
+          "text": "Dead rainbow smelt may be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Brook trout – S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Lake trout – open from February 15 to March 15 and fourth Saturday in May to September 30",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "February 15 to March 15 and fourth Saturday in May to September 30"
+        },
+        {
+          "text": "Northern pike – S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lac des Mille Lacs (48°52′36″ N , 90°30′46″ W ), including Casino Lake (48°56″02″ N , 90°42″57″ W ), Cushing Lake (48°56″10″ N , 90°30″11″W), Panache Lake (48°54″39″ N , 90°26″34″ W ), Pike Lake (48°53″34″ N , 90°30″36″ W ) and all connecting waters between these lakes:",
+      "names": [
+        "Lac des Mille Lacs",
+        "Casino Lake",
+        "Cushing Lake",
+        "Panache Lake",
+        "Pike Lake"
+      ],
+      "rules": [
+        {
+          "text": "Northern pike – open from January 1 to April 14 and second Saturday in May to December 31",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "season",
+          "dates": "January 1 to April 14 and second Saturday in May to December 31"
+        },
+        {
+          "text": "Walleye – S-4 and C-2; must be greater than 33 centimetres, not more than 1 greater than 46 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Helen (49°04′20″ N , 88°16′17″ W )",
+      "names": [
+        "Lake Helen"
+      ],
+      "rules": [
+        {
+          "text": "Dead rainbow smelt may be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Brook trout – S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Northern pike – S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Walleye and sauger – closed all year",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Nipigon and its tributaries downstream from the first falls, rapids, dams or lakes or the entire stream if there are no falls, rapids, dams or lakes Also including: waters on the islands of Lake Nipigon – including Forgan Lake, Bonner Lake, Little Bonner Lake and Jackpot Lake (Madeline Lake); Gull River – downstream from the Highway 527 bridge; Kabitotikwia River – downstream from the Highway 527 bridge; Poshkokagan River – downstream from and including the rapids (49°25′45″ N , 89°04′55″ W ) located 13 kilometres upstream from the Black Sturgeon Road bridge; Wabinosh River – downstream from Wabinosh Lake; Little Jackfish River – downstream from the centre line of the CN railway bridge",
+      "names": [
+        "Lake Nipigon",
+        "Forgan Lake",
+        "Bonner Lake",
+        "Little Bonner Lake",
+        "Jackpot Lake",
+        "Madeline Lake",
+        "Gull River",
+        "Kabitotikwia River",
+        "Poshkokagan River",
+        "Wabinosh River",
+        "Little Jackfish River"
+      ],
+      "rules": [
+        {
+          "text": "Dead rainbow smelt may be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Only artificial lures may be used when angling through the ice",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Only 1 barbless hook may be used",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "No person shall use stringers, impounding devices or live holding boxes",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "A person may hold fish, other than Brook Trout or Lake Trout, in a livewell",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "No possession of live Lake Trout or Brook Trout permitted",
+          "species": [
+            "lake_trout",
+            "brook_trout"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Brook trout – open from fourth Saturday in April to September 15",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "fourth Saturday in April to September 15"
+        },
+        {
+          "text": "Brook trout – S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Lake trout – open from March 1 to September 30",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "March 1 to September 30"
+        },
+        {
+          "text": "Lake trout – S-2 and C-1; not more than 1 greater than 70 centimetres",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Northern pike – open from January 1 to April 14 and third Saturday in May to December 31",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "season",
+          "dates": "January 1 to April 14 and third Saturday in May to December 31"
+        },
+        {
+          "text": "Northern pike – S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Walleye and sauger – open from January 1 to April 14 and June 10 to December 31",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "January 1 to April 14 and June 10 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Nipigon – Ombabika Bay (50°15′ N , 88°15′ W ) and Wabinosh Bay (50°02′ N , 88°50′ W ) and the tributaries of the bays up to the first barrier including the Little Jackfish River downstream from the centre line of the CN railway bridge and Wabinosh River downstream of Wabinosh Lake",
+      "names": [
+        "Lake Nipigon",
+        "Ombabika Bay",
+        "Wabinosh Bay",
+        "Little Jackfish River",
+        "Wabinosh River"
+      ],
+      "rules": [
+        {
+          "text": "Walleye and sauger combined – S-2 and C-2; not more than 1 greater than 46 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Nipigon – West Bay, the waters lying north and west of the north tip of Boles Island",
+      "names": [
+        "Lake Nipigon",
+        "West Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Little Savanne River from the upstream side of the bridge at Railbed Road (49°05′57″ N , 90°18′16″ W ) to its confluence with the Savanne River (48°56′53″ N , 90°15′26″ W )",
+      "names": [
+        "Little Savanne River"
+      ],
+      "rules": [
+        {
+          "text": "Walleye – S-4 and C-2; must be greater than 33 centimetres, not more than 1 greater than 46 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Fish sanctuary – no fishing from April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "McIntyre River",
+      "names": [
+        "McIntyre River"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow trout – S-1; must be greater than 69 centimetres, and C-0",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "McIntyre River – from the footbridge to the dam on the University property in the City of Thunder Bay",
+      "names": [
+        "McIntyre River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Nipigon River",
+      "names": [
+        "Nipigon River"
+      ],
+      "rules": [
+        {
+          "text": "Dead Rainbow Smelt may be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Northern pike – S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Nipigon River and Nipigon Bay – the Nipigon River from the Alexander Falls Dam in Zone 6 to Nipigon Bay in Zone 9, and the waters of Nipigon Bay in Zone 9 north of a line drawn from Simpson Island (48°49'48″ N , 87°40'40″ W ) across the bay to the mainland at 48°51'21″ N , 87°38'47″ W",
+      "names": [
+        "Nipigon River",
+        "Nipigon Bay"
+      ],
+      "rules": [
+        {
+          "text": "Walleye and sauger – closed all year",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Nipigon River",
+      "names": [
+        "Nipigon River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary – no fishing from January 1 to Friday before fourth Saturday in May and Tuesday after Labour Day to December 31 in the following areas: Nipigon River – Backpool below the Alexander Dam east of a line drawn south from the Alexander Dam Log Chute to the northernmost tip of the point of land on the east shore of the Nipigon River; Nipigon River – Gapen's Pool (49°01′ N , 88°15′ W ) that part of the Nipigon River lying east of a line drawn north from the eastern shore abutment of Highway 11/17 bridges to the western tip of a point of land on the eastern shore of the outflow from Lake Helen; Nipigon River – Parmacheene (49°05′ N , 88°19′ W ) from the downstream edge of the Parmacheene C.N.R. bridge abutments, upstream approximately 400 metres to the first narrows",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before fourth Saturday in May and Tuesday after Labour Day to December 31"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Polly Lake (49°07′52″ N , 88°15′58″ W )",
+      "names": [
+        "Polly Lake"
+      ],
+      "rules": [
+        {
+          "text": "Dead rainbow smelt may be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Brook trout – S-1; must be greater than 56 centimetres, and C-0",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Northern pike – S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Walleye and sauger – closed all year",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Savanne River (48°56′ N , 90°17′ W )",
+      "names": [
+        "Savanne River"
+      ],
+      "rules": [
+        {
+          "text": "Walleye – S-4 and C-2; must be greater than 33 centimetres, not more than 1 greater than 46 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Savanne River (48°56′ N , 90°17′ W ) - from One Mile Creek to Dexter Creek.",
+      "names": [
+        "Savanne River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary – no fishing from April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Argon Lake – Grand Trunk Pacific Block 2",
+      "names": [
+        "Argon Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Gessie Lake",
+      "names": [
+        "Gessie Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Henderson Lake – Grand Trunk Pacific Block 2",
+      "names": [
+        "Henderson Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Ice Lake",
+      "names": [
+        "Ice Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lake Nipigon – refer to waterbody exceptions",
+      "names": [
+        "Lake Nipigon"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "McIntyre River – refer to waterbody exceptions",
+      "names": [
+        "McIntyre River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Savanne Lake – Grand Trunk Pacific Block 2",
+      "names": [
+        "Savanne Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Squeers Lake (48°31′ N , 90°33′ W )",
+      "names": [
+        "Squeers Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Nipigon River – refer to waterbody exceptions",
+      "names": [
+        "Nipigon River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – from January 1 to Friday before fourth Saturday in May and Tuesday after Labour Day to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before fourth Saturday in May and Tuesday after Labour Day to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Granite River and Saganaga Lake – Saganaga Falls",
+      "names": [
+        "Granite River",
+        "Saganaga Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Greenwater Creek – from the dam on Greenwater Creek to the first island in Upper Shebandowan Lake",
+      "names": [
+        "Greenwater Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Kashabowie River – from the dam on Kashabowie Lake to the island in Upper Shebandowan Lake",
+      "names": [
+        "Kashabowie River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Little Gunflint Lake",
+      "names": [
+        "Little Gunflint Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Little North Lake",
+      "names": [
+        "Little North Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Little Savanne River – refer to waterbody exceptions",
+      "names": [
+        "Little Savanne River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Maligne River and Curran Bay (Saganaga Lake)",
+      "names": [
+        "Maligne River",
+        "Curran Bay",
+        "Saganaga Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Pine River – near Gunflint Lake",
+      "names": [
+        "Pine River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Savanne River – refer to waterbody exceptions",
+      "names": [
+        "Savanne River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Sawmill Creek and Sawmill Bay – Upper Shebandowan Lake",
+      "names": [
+        "Sawmill Creek",
+        "Sawmill Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Swamp River and Swamp Bay of Lower Shebandowan Lake – Conacher and Hagey Townships",
+      "names": [
+        "Swamp River",
+        "Swamp Bay",
+        "Lower Shebandowan Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Weikwabinonaw River – between Marks Lake and Weikwabinonaw Lake",
+      "names": [
+        "Weikwabinonaw River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Weikwabinonaw River – from Marks Lake upstream to the Weikwabinonaw Lake Road",
+      "names": [
+        "Weikwabinonaw River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Weikwabinonaw River – from Trafalgar Bay on Northern Light Lake extending upstream to its confluence with Nelson Creek, including the unnamed lake known locally as Lily Lake",
+      "names": [
+        "Weikwabinonaw River",
+        "Lily Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing – April 1 to May 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to May 31"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Species exceptions: where one species heading has several Season/Limits blocks each followed by its own list of waters, each listed water got only the Season/Limits lines printed directly above its own list. The page does not say whether a later block that shows only \"Limits\" also inherits the \"Season\" of an earlier block (or whether the \"Additional fishing opportunities\" subheading applies to later blocks). Rule texts keep the subheading because the page places these blocks under it. Affected: Brook trout (the \"All tributaries to Lake Superior\" block, Limits only), Lake trout (Shebandowan Lakes, Season: closed all year), Rainbow Trout (Neebing River, Limits only).",
+    "The \"New\" badge that the page shows in front of some waterbody names was removed (e.g. \"New Arrow River\" -> \"Arrow River\"). It is a marker for rules that are new in 2026, not part of the name.",
+    "Coordinates copied exactly as published, including obvious source typos: Wolf River \"88°34′87″ W\" (87 seconds), Lac des Mille Lacs entry lake coordinates use ″ where ′ is expected (e.g. \"48°56″02″ N\").",
+    "Lake Nipigon: the bullet \"Also including:\" and its 6 sub-bullets describe the waterbody, so they were appended to the waterbody text (and names) rather than treated as rules.",
+    "Names: \"Shebandowan Lakes\" was expanded with \"Upper Shebandowan Lake\", \"Middle Shebandowan Lake\", \"Lower Shebandowan Lake\" for matching (page says only \"Shebandowan Lakes\"). The species entry \"from the Pigeon River to the Nipigon River, all tributaries lying downstream from Highway 61 and Highway 11/17...\" has no names (it covers unnamed tributaries).",
+    "Waterbody rule \"No possession of live Lake Trout or Brook Trout permitted\" (Lake Nipigon) is typed \"gear\" with species lake_trout and brook_trout.",
+    "Not transcribed (outside the three sections): \"Bait restrictions\" section; all of its waters (Arrow River, Jessie Lake, Lake Helen, Nipigon River, Polly Lake) already appear in waterbody exceptions."
+  ]
+}

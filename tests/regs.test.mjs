@@ -40,3 +40,10 @@ test('limit summary', () => {
   assert.equal(r.sport, 4); assert.equal(r.conservation, 2);
   assert.deepEqual(r.notes, ['not more than 1 greater than 46 centimetres']);
 });
+
+test('holiday-relative dates', () => {
+  assert.equal(parseDateExpr('the day after Labour Day', 2026).toDateString(), new Date(2026, 8, 8).toDateString());
+  assert.equal(parseDateExpr('Friday before Family Day (Ontario)', 2026).toDateString(), new Date(2026, 1, 13).toDateString());
+  assert.equal(parseDateExpr('Friday after the second Saturday in May', 2026).toDateString(), new Date(2026, 4, 15).toDateString());
+  assert.equal(parseDateExpr('last day in February', 2026).toDateString(), new Date(2026, 1, 28).toDateString());
+});

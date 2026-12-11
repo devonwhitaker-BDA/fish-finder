@@ -4,7 +4,7 @@
 
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july',
   'august', 'september', 'october', 'november', 'december'];
-const ORDINALS = { first: 1, '1st': 1, second: 2, '2nd': 2, third: 3, '3rd': 3, fourth: 4, '4th': 4, last: -1 };
+const ORDINALS = { '1': 1, '2': 2, '3': 3, '4': 4, first: 1, '1st': 1, second: 2, '2nd': 2, third: 3, '3rd': 3, fourth: 4, '4th': 4, last: -1 };
 const WEEKDAYS = { sunday: 0, monday: 1, tuesday: 2, wednesday: 3, thursday: 4, friday: 5, saturday: 6 };
 
 let cache = null;
@@ -30,18 +30,24 @@ function nthWeekday(year, month, weekday, n) {
 
 /** Parse one date expression for a given year. Returns a Date (local midnight) or null. */
 export function parseDateExpr(expr, year) {
-  let s = expr.trim().toLowerCase().replace(/^the\s+/, '').replace(/\s+/g, ' ');
+  let s = expr.trim().toLowerCase().replace(/\(ontario\)/g, '').replace(/^the\s+/, '').replace(/\s+/g, ' ').trim();
   if (s === 'labour day') return nthWeekday(year, 8, 1, 1);
-  let m = s.match(/^([a-z]+) (\d{1,2})$/);
+  if (s === 'family day') return nthWeekday(year, 1, 1, 3); // third Monday in February
+  const after = s.match(/^day after (.+)$/);
+  if (after) { const d = parseDateExpr(after[1], year); if (d) d.setDate(d.getDate() + 1); return d; }
+  let m = s.match(/^last day (?:in|of) ([a-z]+)$/);
+  if (m && MONTHS.includes(m[1])) return new Date(year, MONTHS.indexOf(m[1]) + 1, 0);
+  m = s.match(/^([a-z]+) (\d{1,2})(?:st|nd|rd|th)?$/);
   if (m && MONTHS.includes(m[1])) return new Date(year, MONTHS.indexOf(m[1]), Number(m[2]));
   let offset = 0;
-  m = s.match(/^(friday|thursday|saturday|sunday) before (.+)$/);
+  m = s.match(/^(monday|tuesday|wednesday|thursday|friday|saturday|sunday) (before|after) (.+)$/);
   if (m) {
-    const target = parseDateExpr(m[2], year);
+    const target = parseDateExpr(m[3], year);
     if (!target) return null;
     const want = WEEKDAYS[m[1]];
+    const step = m[2] === 'before' ? -1 : 1;
     const d = new Date(target);
-    do { d.setDate(d.getDate() - 1); } while (d.getDay() !== want);
+    do { d.setDate(d.getDate() + step); } while (d.getDay() !== want);
     return d;
   }
   m = s.match(/^([a-z0-9]+) ([a-z]+) in ([a-z]+)$/);
@@ -55,7 +61,7 @@ export function parseDateExpr(expr, year) {
 export function parseRanges(text, year) {
   const ranges = [];
   for (const part of text.split(/\s+and\s+/i)) {
-    const m = part.match(/^(.+?)\s+to\s+(.+)$/i);
+    const m = part.replace(/^from\s+/i, '').match(/^(.+?)\s+to\s+(.+)$/i);
     if (!m) return null;
     const start = parseDateExpr(m[1], year);
     const end = parseDateExpr(m[2], year);

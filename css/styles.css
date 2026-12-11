@@ -132,3 +132,12 @@ ul.tight li { margin-bottom: .2rem; }
   #gpsBtn { flex: 1 1 100%; }
   .brand { width: 100%; padding: 0; }
 }
+
+/* Lake-specific rules */
+.exc { background: var(--bg); border-radius: 8px; padding: .5rem .65rem; margin: .45rem 0; }
+.exc-where { margin: 0 0 .3rem; font-size: .84rem; }
+.exc-where .chip { margin-right: .3rem; border-color: var(--accent-2); color: var(--accent-2); }
+.exc ul.tight { font-size: .84rem; }
+.status.mini { font-size: .72rem; padding: .05rem .4rem; font-weight: 600; margin-left: .2rem; }
+.area-rules { margin: .6rem 0; font-size: .85rem; }
+.area-rules summary { cursor: pointer; color: var(--accent); }

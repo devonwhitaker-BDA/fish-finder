@@ -1,0 +1,2406 @@
+{
+  "zone": 11,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-11",
+  "entries": [
+    {
+      "section": "species",
+      "waterbody": "Barnett Lake (47°09′05″N, 80°02′37″W)",
+      "names": [
+        "Barnett Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Bartle Lake (47°30′00″N, 79°50′00″W)",
+      "names": [
+        "Bartle Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Bastien Lake (Tower Lake) (46°23′56″N, 78°54′52″W)",
+      "names": [
+        "Bastien Lake",
+        "Tower Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Beach Lake (46°44′11″N, 79°47′48″W)",
+      "names": [
+        "Beach Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Best Lake 73 (47°09′30″N, 79°45′41″W)",
+      "names": [
+        "Best Lake 73"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Brown’s Lake (47°06′57″N, 80°05′18″W)",
+      "names": [
+        "Brown’s Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Coppersand Lake (47°08′44″N, 80°03′47″W)",
+      "names": [
+        "Coppersand Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Dokis Pond (46°07′23″N, 80°02′46″W)",
+      "names": [
+        "Dokis Pond"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Fork Lake (46°09′13″N, 78°43′53″W)",
+      "names": [
+        "Fork Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Froggy Lake (46°17′12″N, 79°07′22″W)",
+      "names": [
+        "Froggy Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Gillies Limit Lake 19 (47°16′04″N, 79°46′59″W)",
+      "names": [
+        "Gillies Limit Lake 19"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Gillies Limit Lake 51 (47°16′57″N, 79°42′44″W)",
+      "names": [
+        "Gillies Limit Lake 51"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Glassy Lake (46°23′16″N, 79°06′50″W)",
+      "names": [
+        "Glassy Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Herbert Lake (46°58′48″N, 80°08′17″W)",
+      "names": [
+        "Herbert Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "High Lake (46°53′46″N, 80°20′28″W)",
+      "names": [
+        "High Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hillcrest Lake (47°00′52″N, 80°03′24″W)",
+      "names": [
+        "Hillcrest Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hook Lake (47°08′10″N, 79°50′47″W)",
+      "names": [
+        "Hook Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hush Hush Lake (47°08′12″N, 80°02′54″W)",
+      "names": [
+        "Hush Hush Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Indian Lake (46°28′05″N, 79°08′19″W)",
+      "names": [
+        "Indian Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lake 697 (46°29′51″N, 79°04′00″W)",
+      "names": [
+        "Lake 697"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lake 2 (Pothole 2) (46°30′12″N, 79°09′44″W)",
+      "names": [
+        "Lake 2",
+        "Pothole 2"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little McConnell Lake (46°45′12″N, 79°20′13″W)",
+      "names": [
+        "Little McConnell Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Love Lake (45°59′20″N, 79°19′47″W)",
+      "names": [
+        "Love Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Malloch Lake (47°04′43″N, 80°03′04″W)",
+      "names": [
+        "Malloch Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Mirror Lake (46°25′24″N, 79°07′05″W)",
+      "names": [
+        "Mirror Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Montreuil Lake (46°25′54″N, 78°54′28″W)",
+      "names": [
+        "Montreuil Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Mowat Lake (47°28′51″N, 79°57′37″W)",
+      "names": [
+        "Mowat Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Mug Lake (46°44′33″N, 79°22′30″W)",
+      "names": [
+        "Mug Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Norway Lake (46°45′08″N, 79°15′08″W)",
+      "names": [
+        "Norway Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Pine Lake (46°44′47″N, 79°16′39″W)",
+      "names": [
+        "Pine Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Pole Lake (46°43′45″N, 79°21′50″W)",
+      "names": [
+        "Pole Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Price Lake (46°58′03″N, 80°07′32″W)",
+      "names": [
+        "Price Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Quarry Lake (46°43′43″N, 79°21′12″W)",
+      "names": [
+        "Quarry Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Redbark Lake (46°59′45″N, 80°09′55″W)",
+      "names": [
+        "Redbark Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Robert Lake (Head Lake)",
+      "names": [
+        "Robert Lake",
+        "Head Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Roko Lake (47°07′12″N, 80°02′52″W)",
+      "names": [
+        "Roko Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Round Lake (46°46′34″N, 79°18′55″W)",
+      "names": [
+        "Round Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Secord Lake (46°45′25″N, 79°24′54″W)",
+      "names": [
+        "Secord Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Side Rock Lake (47°04′36″N, 80°03′34″W)",
+      "names": [
+        "Side Rock Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Strathcona Lake 25 (47°01′23″N, 79°46′40″W)",
+      "names": [
+        "Strathcona Lake 25"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Teasdale Lake (46°21′20″N, 79°02′30″W)",
+      "names": [
+        "Teasdale Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Turtle Lake (46°09′15″N, 79°01′52″W)",
+      "names": [
+        "Turtle Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Whitefawn Lake (46°23′23″N, 79°27′53″W)",
+      "names": [
+        "Whitefawn Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Crooked Lake (46°02′45″N, 79°50′36″W)",
+      "names": [
+        "Crooked Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hearst Lake (47°17′28″N, 79°45′34″W)",
+      "names": [
+        "Hearst Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Justin Lake (First Justin) (47°20′36″N, 79°53′27″W)",
+      "names": [
+        "Justin Lake",
+        "First Justin"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Kingston Lake (47°35′17″N, 80°05′39″W)",
+      "names": [
+        "Kingston Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Kitt Lake",
+      "names": [
+        "Kitt Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "McNab Lake (47°09′48″N, 79°40′18″W)",
+      "names": [
+        "McNab Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Roosevelt Lake (47°15′38″N, 79°42′45″W)",
+      "names": [
+        "Roosevelt Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Stormy Lake (46°04′47″N, 79°46′29″W)",
+      "names": [
+        "Stormy Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Threetrails Lake (46°44′07″N, 79°16′18″W)",
+      "names": [
+        "Threetrails Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Tooth Lake (47°10′53″N, 79°30′31″W)",
+      "names": [
+        "Tooth Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Lake Trout (Additional fishing opportunities) - Limits: S-2 and C-1; no size limit",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Florence Lake (47°13′36″N, 80°33′09″W)",
+      "names": [
+        "Florence Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout - Season: closed all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Cross Lake (46°52’19”N, 79°57’57”W)",
+      "names": [
+        "Cross Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout - Limits: S-2; not more than 1 greater than 50 centimetres, and C-1",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Diamond Lake (47°12’12”N, 80°14’37”W)",
+      "names": [
+        "Diamond Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout - Limits: S-2; not more than 1 greater than 50 centimetres, and C-1",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Kokoko Lake (47°05’31”N, 80°01’45”W)",
+      "names": [
+        "Kokoko Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout - Limits: S-2; not more than 1 greater than 50 centimetres, and C-1",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Makobe Lake (47°26’49”N, 80°25’47”W)",
+      "names": [
+        "Makobe Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout - Limits: S-2; not more than 1 greater than 50 centimetres, and C-1",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Obabika Lake (47°00’60”N, 80°16’26”W)",
+      "names": [
+        "Obabika Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake Trout - Limits: S-1 and C-0",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Cut Lake (46°45′47”N, 79°16′02”W) - McAuslan Township",
+      "names": [
+        "Cut Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before third Saturday in May and day after Labour Day to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before third Saturday in May and day after Labour Day to December 31"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "French River - waters lying south of the Five Finger Rapids, and west of the Chaudière Dam downstream to the Highway 69 bridge including Wolseley Bay, the North Channel of the French River, 18 Mile Bay, Ranger Bay and Dry Pine Bay to the Highway 607 Bridge",
+      "names": [
+        "French River",
+        "Wolseley Bay",
+        "18 Mile Bay",
+        "Ranger Bay",
+        "Dry Pine Bay"
+      ],
+      "rules": [
+        {
+          "text": "Largemouth and smallmouth bass combined - S-4 and C-2; any size",
+          "species": [
+            "largemouth_bass",
+            "smallmouth_bass"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Muskellunge - S-1; must be greater than 137 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Northern pike - S-4; not more than 1 greater than 61 centimetres, none greater than 86 centimetres, C-2; none greater than 61 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Green Lake (46°48'26\"N, 79°14'50\"W) - Parkman Township",
+      "names": [
+        "Green Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Brook trout - open from May 1 to September 30",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "May 1 to September 30"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "McConnell Lake (46°44'23\"N, 79°20'23\"W) - McAuslan Township",
+      "names": [
+        "McConnell Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before third Saturday in May and day after Labour Day to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before third Saturday in May and day after Labour Day to December 31"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Nipissing - Iron Island vicinity, 100 metres around shore",
+      "names": [
+        "Lake Nipissing"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - no fishing from March 16 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 16 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Nipissing - Wasi Falls, waters of Lake Nipissing lying east of the east boundary of Lot 9, Concession 24, and south of a line joining this projection where it meets Lake Nipissing to the northwest tip of Burford Point, and mouth of the Wistiswasing River (North Himsworth Township)",
+      "names": [
+        "Lake Nipissing",
+        "Wistiswasing River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - no fishing from March 16 to May 31 and October 1 to November 30",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 16 to May 31 and October 1 to November 30"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Nipissing - including the waters of the French River from the Chaudière and the Little Chaudière dams to Lake Nipissing; the west bay of Lake Nipissing in Haddo Township; the northwest bay of Lake Nipissing to the falls of MacPherson Creek; the Sturgeon River from Lake Nipissing to the dam at Sturgeon Falls; the Veuve River from Lake Nipissing to the chutes located in Lot 5 in Concession 1 in Caldwell Township; the Lavase River from Lake Nipissing to the Champlain Park Boat Ramp (46°14'31\"N., 79°25'11\"W) in the city of North Bay, the South River from Lake Nipissing to Highway 654; and the entire West Arm of Lake Nipissing including Cross Lake",
+      "names": [
+        "Lake Nipissing",
+        "French River",
+        "Sturgeon River",
+        "Veuve River",
+        "Lavase River",
+        "South River",
+        "Cross Lake"
+      ],
+      "rules": [
+        {
+          "text": "Closed to all species - from March 16 to Friday before third Saturday in May and December 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 16 to Friday before third Saturday in May and December 1 to December 31"
+        },
+        {
+          "text": "Muskellunge - open from third Saturday in June to November 30",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "season",
+          "dates": "third Saturday in June to November 30"
+        },
+        {
+          "text": "Muskellunge - S-1 and C-0; must be greater than 137 centimetres",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Northern pike - S-4 and C-2; not more than 1 greater than 61 centimetres, none greater than 86 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Walleye and yellow perch - open from January 1 to March 15 and third Saturday in May to October 15",
+          "species": [
+            "walleye",
+            "yellow_perch"
+          ],
+          "type": "season",
+          "dates": "January 1 to March 15 and third Saturday in May to October 15"
+        },
+        {
+          "text": "Walleye - S-2 and C-1; must be between 40-45 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Temagami (46°59'36\"N.,, 80°04'15\"W)",
+      "names": [
+        "Lake Temagami"
+      ],
+      "rules": [
+        {
+          "text": "Only live or dead baitfish less than 13 centimetres in length may be used as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Lake trout - open February 15 to third Sunday in March and third Saturday in May to September 30",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "February 15 to third Sunday in March and third Saturday in May to September 30"
+        },
+        {
+          "text": "Lake trout - S-2; not more than 1 greater than 50 centimetres, and C-1, from February 15 to third Sunday in March and third Saturday in May to Labour Day",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Lake trout - S-0 and C-0; day after Labour Day to September 30",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Lake whitefish - S-25 and C-12",
+          "species": [
+            "lake_whitefish"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Walleye - none between 46-60 centimetres, not more than 1 greater than 60 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Fish sanctuary - no fishing from Monday after third Sunday in March to June 15 in the following areas: Gull Creek from dam at outlet of Gull Lake to 200 metres in an arc extending into Lake Temagami",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "Monday after third Sunday in March to June 15"
+        },
+        {
+          "text": "Fish sanctuary - no fishing from Monday after third Sunday in March to June 15 in the following areas: Kokoko Bay north of Island 1063",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "Monday after third Sunday in March to June 15"
+        },
+        {
+          "text": "Fish sanctuary - no fishing from Monday after third Sunday in March to June 15 in the following areas: Spawning Creek from Spawning Lake, including all waters of Spawning Bay and Loon Bay",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "Monday after third Sunday in March to June 15"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Shanty Lake (46°45'45″N, 79°19'41″W) - McAuslan Township",
+      "names": [
+        "Shanty Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Fish sanctuary - no fishing from January 1 to April 30 and October 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to April 30 and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Surecatch Lake (46°48'07″N, 79°15'15″W) - Parkman Township",
+      "names": [
+        "Surecatch Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Brook trout - open from May 1 to September 30",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "May 1 to September 30"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Trout Lake - (46°19′09″N, 79°20′11″W) - City of North Bay and East Ferris Township",
+      "names": [
+        "Trout Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout and Atlantic salmon - open from third Saturday in June to Friday before fourth Saturday in June",
+          "species": [
+            "lake_trout",
+            "atlantic_salmon"
+          ],
+          "type": "season",
+          "dates": "third Saturday in June to Friday before fourth Saturday in June"
+        },
+        {
+          "text": "Lake trout and Atlantic salmon - S-1 and C-1; must be less than 55 centimetres",
+          "species": [
+            "lake_trout",
+            "atlantic_salmon"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Fish sanctuary - no fishing from May 15 to July 31 in the following areas: Trout Lake - East Ferris Township, lying between the water’s edge and a line drawn 30 metres in perpendicular distance from Poplar Island along the west side of the island from the northwest tip of the island to the southwest tip of the island",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "May 15 to July 31"
+        },
+        {
+          "text": "Fish sanctuary - no fishing from May 15 to July 31 in the following areas: Trout Lake - Widdifield Township, lying within a line drawn from the most westerly tip of Kirkwood Island, commonly known as Camp Island extending 50 metres into the water and paralleling the shore for a distance of 500 metres then back to the south shore",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "May 15 to July 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Aurora Lake - Gamble Township",
+      "names": [
+        "Aurora Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Four Mile Creek - Widdifield Township, within Lots 8 and 9 in Concession B",
+      "names": [
+        "Four Mile Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Little Aurora Lake - Gamble Township",
+      "names": [
+        "Little Aurora Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Little Whitepine Lake - Gamble Township",
+      "names": [
+        "Little Whitepine Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Whirligig Lake - Gamble Township",
+      "names": [
+        "Whirligig Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Whitepine Lake - Gamble Township",
+      "names": [
+        "Whitepine Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Blue Lake - McAuslan Township",
+      "names": [
+        "Blue Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - January 1 to April 30 and October 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to April 30 and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Shanty Lake - refer to waterbody exceptions",
+      "names": [
+        "Shanty Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - January 1 to April 30 and October 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to April 30 and October 1 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Wicksteed Lake - Kenny, Gladman, Flett, Gooderham and Milne Townships",
+      "names": [
+        "Wicksteed Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - January 1 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Cut Lake - refer to waterbody exceptions",
+      "names": [
+        "Cut Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "McConnell Lake - refer to waterbody exceptions",
+      "names": [
+        "McConnell Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - January 1 to Friday before third Saturday in May and the day after Labour Day to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before third Saturday in May and the day after Labour Day to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Kaibuskong Bay - in front of Bonfield Township",
+      "names": [
+        "Kaibuskong Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Kaibuskong River - from Sheedy Lake to Kaibuskong Bay",
+      "names": [
+        "Kaibuskong River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Sharpes Creek - from Highway 17 to Kaibuskong Bay",
+      "names": [
+        "Sharpes Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Talon Lake - in front of Olrig and Calvin Townships, including Kaibuskong Bay",
+      "names": [
+        "Talon Lake",
+        "Kaibuskong Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Restoule Lake and River - Patterson Township, that part in Lots 24 and 25, Concessions 3 and 4",
+      "names": [
+        "Restoule Lake",
+        "Restoule River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Duchesney Creek - City of North Bay and Commanda Township, from Lake Nipissing to the C.N.R. bridge",
+      "names": [
+        "Duchesney Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 16 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 16 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lake Nipissing - refer to waterbody exceptions",
+      "names": [
+        "Lake Nipissing"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 16 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 16 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "South River - the waters of the South River lying between the bridge that forms part of Highway 654 and the northerly boundary of Concession 14 (Nipissing Township)",
+      "names": [
+        "South River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 16 to Friday before third Saturday in May and October 1 to November 30",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 16 to Friday before third Saturday in May and October 1 to November 30"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lake Nipissing - refer to waterbody exceptions",
+      "names": [
+        "Lake Nipissing"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 16 to May 31 and October 1 to November 30",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 16 to May 31 and October 1 to November 30"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Ferrim Creek - Cynthia Township, from Ferrim Lake to 200 metres in an arc extending out into Kokoko Lake",
+      "names": [
+        "Ferrim Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - Monday after third Sunday in March to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "Monday after third Sunday in March to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lake Temagami - refer to waterbody exceptions",
+      "names": [
+        "Lake Temagami"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - Monday after third Sunday in March to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "Monday after third Sunday in March to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Anima-Nipissing River - Banting Township, from 100 metres in an arc extending out into Red Squirrel Lake to a point upstream 400 metres",
+      "names": [
+        "Anima-Nipissing River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Friday Creek - Cassels Township, including the waters in an arc extending 200 metres out into Obashkong Lake",
+      "names": [
+        "Friday Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Kanichee Creek - Strathy Township, from Kanichee Lake to 200 metres in an arc extending out into Net Lake",
+      "names": [
+        "Kanichee Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Mattawa River - Papineau and Mattawan Townships, from the face of Hurdman Dam to 200 metres downstream",
+      "names": [
+        "Mattawa River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Montreal River - Town of Latchford and Gillies Limit Township, Ontario Hydro dam to 30 metres south of the Ontario Northland Transportation Commission bridge",
+      "names": [
+        "Montreal River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Montreal River (Ragged Chute Dam) – Gillies Limit Township, the waters from the Ragged Chute Dam (47°16′33.87″N, 79°40′21.60″W) to 150 metres downstream of the concrete abutments at Fountain Falls (47°16′10.64″N, 79°39′07.25″W).",
+      "names": [
+        "Montreal River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Net Creek - Cassels Township, from dam on Net Lake to 200 metres in an arc extending out into Cassels Lake",
+      "names": [
+        "Net Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Net Lake - Temagami Township, 100 metres easterly and westerly of the O.N.R. bridge",
+      "names": [
+        "Net Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Thieving Bear Creek - Best Township, from Thieving Bear Lake to 200 metres in an arc extending out into Net Lake",
+      "names": [
+        "Thieving Bear Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Tomiko River - from the bridge in Lot 8, Concession 4, Grant Township to Tomiko Lake",
+      "names": [
+        "Tomiko River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to June 15",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 15"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Memesagamesing Lake and Rainy Creek - Hardy Township, waters that fall within Lots 22, 23, 24, 25, Concession 7",
+      "names": [
+        "Memesagamesing Lake",
+        "Rainy Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to Friday before third Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to Friday before third Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Trout Lake - refer to waterbody exceptions",
+      "names": [
+        "Trout Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - May 15 to July 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "May 15 to July 31"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

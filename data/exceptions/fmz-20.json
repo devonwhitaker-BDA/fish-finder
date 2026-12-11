@@ -1,0 +1,147 @@
+{
+  "zone": 20,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-20",
+  "entries": [
+    {
+      "section": "waterbody",
+      "waterbody": "All waters of FMZ 20",
+      "names": [],
+      "rules": [
+        {
+          "text": "Two lines may be used when angling from a boat in open water, excluding: Hamilton Harbour; Toronto Harbour; Frenchman’s Bay; Murray Canal; Presqu’ile Bay; Weller’s Bay; East Lake; West Lake; St. Lawrence River (waters lying east of a line drawn between Bishops Point and the easternmost tips of Howe and Wolfe islands); all other tributaries to Lake Ontario",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "St. Lawrence River, waters east of a line drawn between Bishops Point and the easternmost tips of Howe and Wolfe Islands, and including Lake St. Francis",
+      "names": [
+        "St. Lawrence River",
+        "Lake St. Francis"
+      ],
+      "rules": [
+        {
+          "text": "Walleye - Limits: S-4 and C-2; no size limit",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lake St. Francis and the waters of the St. Lawrence River lying east of Robert H. Saunders Generating Station",
+      "names": [
+        "Lake St. Francis",
+        "St. Lawrence River"
+      ],
+      "rules": [
+        {
+          "text": "Yellow perch - Season: open from January 1 to March 31 and second Saturday in May to December 31",
+          "species": [
+            "yellow_perch"
+          ],
+          "type": "season",
+          "dates": "January 1 to March 31 and second Saturday in May to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Consecon Creek - Hillier and Ameliasburgh Townships, from the dam in the Village of Consecon to Weller’s Bay",
+      "names": [
+        "Consecon Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to Friday before first Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to Friday before first Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Consecon Creek - Hillier Township, from Lot 86 in Concession 5 to the mouth of the creek",
+      "names": [
+        "Consecon Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to Friday before first Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to Friday before first Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Moira River and Bay of Quinte - from the Lott Dam downstream, including Belleville Harbour in the Bay of Quinte",
+      "names": [
+        "Moira River",
+        "Bay of Quinte",
+        "Belleville Harbour"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to Friday before first Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to Friday before first Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Napanee River - Town of Napanee, from the waterfalls at Springside Park downstream to the bridge at Centre Street",
+      "names": [
+        "Napanee River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to Friday before first Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to Friday before first Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Trent River - City of Quinte West, between the first dam north of Lake Ontario downstream to the south side of the Dundas Street bridge and the Trent Canal from Lock Number 1 downstream to where it joins the Trent River",
+      "names": [
+        "Trent River",
+        "Trent Canal"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - April 1 to Friday before first Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to Friday before first Saturday in May"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

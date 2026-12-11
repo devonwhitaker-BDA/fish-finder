@@ -1,0 +1,123 @@
+{
+  "zone": 9,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-9",
+  "entries": [
+    {
+      "section": "species",
+      "waterbody": "Lake Superior, east of the Pic River (Zone 9)",
+      "names": [
+        "Lake Superior"
+      ],
+      "rules": [
+        {
+          "text": "Rainbow trout - Limits: S-2 and C-1",
+          "species": [
+            "rainbow_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Nipigon River and Nipigon Bay — The Nipigon River from the Alexander Falls Dam in Zone 6 to Nipigon Bay in Zone 9, and the waters of Nipigon Bay in Zone 9 north of a line drawn from Simpson Island (48°49'48\" N , 87°40'40\" W ) across the bay to the mainland at 48°51'21\" N , 87°38'47\" W",
+      "names": [
+        "Nipigon River",
+        "Nipigon Bay"
+      ],
+      "rules": [
+        {
+          "text": "Walleye and sauger - Season: closed all year",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Montreal River — from the first Great Lakes Power Dam to Lake Superior",
+      "names": [
+        "Montreal River"
+      ],
+      "rules": [
+        {
+          "text": "Walleye and sauger - Season: open from January 1 to March 31 and July 1 to December 31",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "January 1 to March 31 and July 1 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "All waters of FMZ 9",
+      "names": [
+        "Lake Superior"
+      ],
+      "rules": [
+        {
+          "text": "Two lines may be used when trolling from a boat in open water",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lake Superior — Black Bay to the southern tip of the Black Bay Peninsula (48°24'35\" N , 88°33'37\" W ) to Magnet Island, to Porphyry Island, to an unnamed point (48°20'28\" N , 88°46'09\" W ) on the southeast side of Sibley Peninsula",
+      "names": [
+        "Lake Superior",
+        "Black Bay"
+      ],
+      "rules": [
+        {
+          "text": "Northern pike — open all year",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Northern pike — S-2, not more than 1 greater than 70 centimetres, none greater than 90 centimetres, and C-1; none greater than 90 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Walleye and sauger — open July 1 to December 31",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "July 1 to December 31"
+        },
+        {
+          "text": "Walleye and sauger — S-2 and C-1; must be between 40–50 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Zone 9 page has no \"Fish sanctuaries\" section.",
+    "The \"New\" badge that the page shows in front of some waterbody names was removed (e.g. \"New Arrow River\" -> \"Arrow River\"). It is a marker for rules that are new in 2026, not part of the name. (Zone 9: \"New Lake Superior — Black Bay\".)",
+    "The waterbody heading \"All waters of FMZ 9\" was given the name \"Lake Superior\", because Zone 9 consists of Lake Superior (excluding most tributaries and the islands of St. Ignace, Simpson and Michipicoten)."
+  ]
+}

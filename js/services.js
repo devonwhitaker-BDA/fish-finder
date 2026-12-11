@@ -45,7 +45,7 @@ export async function getZone(lat, lon) {
 
 /** Ontario's Aquatic Resource Area record for the lake at (or near) a point. */
 export async function getLake(lat, lon) {
-  const fields = 'OFFICIAL_WATERBODY_NAME,WATERBODY_ALIAS_NAME1,WATERBODY_TYPE,THERMAL_REGIME,FISH_SPECIES_SUMMARY,MAXIMUM_DEPTH,MEAN_DEPTH,SURFACE_AREA,SECCHI_DEPTH,WATERBODY_LID,FISHERIES_MANAGEMENT_ZONE_ID';
+  const fields = 'OFFICIAL_WATERBODY_NAME,CORPORATE_WATERBODY_NAME,WATERBODY_ALIAS_NAME1,WATERBODY_ALIAS_NAME2,WATERBODY_TYPE,THERMAL_REGIME,FISH_SPECIES_SUMMARY,MAXIMUM_DEPTH,MEAN_DEPTH,SURFACE_AREA,SECCHI_DEPTH,WATERBODY_LID,FISHERIES_MANAGEMENT_ZONE_ID';
   let d = await getJSON(`${ARA_LAYER}/query`, { ...pointQuery(lat, lon), outFields: fields });
   if (!d.features?.length) {
     // Standing on shore? Look within 300 m.
@@ -55,6 +55,7 @@ export async function getLake(lat, lon) {
   if (!a) return null;
   return {
     name: a.OFFICIAL_WATERBODY_NAME || a.WATERBODY_ALIAS_NAME1 || 'Unnamed waterbody',
+    names: [...new Set([a.OFFICIAL_WATERBODY_NAME, a.CORPORATE_WATERBODY_NAME, a.WATERBODY_ALIAS_NAME1, a.WATERBODY_ALIAS_NAME2].filter(Boolean))],
     type: a.WATERBODY_TYPE,
     thermal: a.THERMAL_REGIME,
     species: (a.FISH_SPECIES_SUMMARY || '').split(',').map((s) => s.trim()).filter(Boolean),

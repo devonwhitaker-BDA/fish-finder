@@ -1,0 +1,1469 @@
+{
+  "zone": 4,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-4",
+  "entries": [
+    {
+      "section": "species",
+      "waterbody": "Berglund Lake (49°35′50″ N, 91°38′27″ W)",
+      "names": [
+        "Berglund Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Bill Lake (50°04′02″ N, 93°58′07″ W)",
+      "names": [
+        "Bill Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Butler Lake (49°29′10″ N, 91°50′13″ W)",
+      "names": [
+        "Butler Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Dog Lake (50°00′51″ N, 94°00′49″ W)",
+      "names": [
+        "Dog Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Highway Lake (50°04′16″ N, 92°01′30″ W)",
+      "names": [
+        "Highway Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Krisko Lake (49°42′33″ N, 91°12′60″ W)",
+      "names": [
+        "Krisko Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little Butler Lake (49°28′41″ N, 91°50′29″ W)",
+      "names": [
+        "Little Butler Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little Snowstorm Lake (49°37′26″ N, 91°43′06″ W)",
+      "names": [
+        "Little Snowstorm Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "McLaurin Lake (49°43′13″ N, 91°12′05″ W)",
+      "names": [
+        "McLaurin Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Nyilas Lake (50°03′57″ N, 92°04′20″ W)",
+      "names": [
+        "Nyilas Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "O’Dell Lake (49°24′01″ N, 91°35′10″ W)",
+      "names": [
+        "O’Dell Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Reguly Lake (49°38′01″ N, 91°43′40″ W)",
+      "names": [
+        "Reguly Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Shrimp Lake (49°35′26″ N, 91°38′55″ W)",
+      "names": [
+        "Shrimp Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Snowstorm Lake (49°37′17″ N, 91°43′27″ W)",
+      "names": [
+        "Snowstorm Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Snyder Lake (50°03′52″ N, 92°04′40″ W)",
+      "names": [
+        "Snyder Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Wreck Lake (50°02′50″ N, 94°08′13″ W)",
+      "names": [
+        "Wreck Lake"
+      ],
+      "rules": [
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        },
+        {
+          "text": "Brook trout (Additional fishing opportunities) - Limits: S-5 and C-2; no size limit",
+          "species": [
+            "brook_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Cedarbough Lake (49°58′49″ N, 92°11′37″ W) and all connecting streams to Little Vermilion Lake (50°00'06″ N, 92°09′18″ W)",
+      "names": [
+        "Cedarbough Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Season: closed all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little Vermilion Lake (50°00′06″ N, 92°09′18″ W) and all connecting streams to Cedarbough Lake (49°58′49″ N, 92°11′37″ W)",
+      "names": [
+        "Little Vermilion Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout - Season: closed all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Confusion Lake (50°40′00″ N, 94°09′00″ W)",
+      "names": [
+        "Confusion Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 91 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Flat Lake (50°57′43″ N, 93°57′12″ W) - Baird Township",
+      "names": [
+        "Flat Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 91 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Russett Lake (50°58′31″ N, 93°55′45″ W) - Baird Township",
+      "names": [
+        "Russett Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 91 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake (Paul-Orr Lake) (50°59′24″ N, 93°56′02″ W)",
+      "names": [
+        "Paul-Orr Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 91 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Unnamed Lake (Spires Lake) (50°58′42″ N, 93°58′45″ W)",
+      "names": [
+        "Spires Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 91 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Cliff Lake (50°10′08″ N, 93°17′60″ W) - at Highway 105",
+      "names": [
+        "Cliff Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 137 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Longlegged Lake (50°45′00″ N, 94°05′00″ W)",
+      "names": [
+        "Longlegged Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 137 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Perrault Lake (50°17′ N, 93°08′ W)",
+      "names": [
+        "Perrault Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 137 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Graystone Lake (49°59′11″ N, 91°02′38″ W) - from Highway 599 to a line drawn across Graystone Lake at 91°03′13″ W",
+      "names": [
+        "Graystone Lake"
+      ],
+      "rules": [
+        {
+          "text": "Walleye - Season: January 1 to March 31 and June 15 to December 31",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "January 1 to March 31 and June 15 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Post Creek - from the base of the waterfall in Post Bay to latitude 49°55′36″ N on Sturgeon Lake",
+      "names": [
+        "Post Creek"
+      ],
+      "rules": [
+        {
+          "text": "Walleye - Season: January 1 to March 31 and June 15 to December 31",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "January 1 to March 31 and June 15 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Sturgeon Lake (49°55′38″ N, 90°53′49″ W) - described as Trappers Point Bay from 50°11′55″ N to the intersection of Trout Creek and Second Creek with Highway 599",
+      "names": [
+        "Sturgeon Lake",
+        "Trappers Point Bay"
+      ],
+      "rules": [
+        {
+          "text": "Walleye - Season: January 1 to March 31 and June 15 to December 31",
+          "species": [
+            "walleye"
+          ],
+          "type": "season",
+          "dates": "January 1 to March 31 and June 15 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Big Vermilion Lake (50°02'00\" N, 92°13'00\" W)",
+      "names": [
+        "Big Vermilion Lake"
+      ],
+      "rules": [
+        {
+          "text": "Only artificial lures may be used",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Only 1 line may be used when angling through the ice",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Lake trout - none between 45-60 centimetres, not more than 1 greater than 60 centimetres",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Cedar Lake (50°10′08″ N, 93°07′11″ W)",
+      "names": [
+        "Cedar Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - S-1; must be greater than 137 centimetres and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Cedar Lake - Louise Rapids and Nelson Lake",
+      "names": [
+        "Cedar Lake",
+        "Louise Rapids",
+        "Nelson Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - no fishing from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Cloudlet Lake (49°58'50\" N., 92°21'13\" W.), Hooch Lake (49°57'57\" N., 92°19'20\" W.), Muskie (Maskinonge) Lake (49°56'58\" N., 92°17'41\" W.) and all connecting waters - Echo, Lomond, Pickerel and Vermilion Townships",
+      "names": [
+        "Cloudlet Lake",
+        "Hooch Lake",
+        "Muskie Lake",
+        "Maskinonge Lake"
+      ],
+      "rules": [
+        {
+          "text": "Only artificial lures and 1 barbless hook may be used",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Fish sanctuary - no fishing from January 1 to Friday before the third Saturday in June and December 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before the third Saturday in June and December 1 to December 31"
+        },
+        {
+          "text": "Muskellunge - S-0 and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Northern pike - S-0 and C-0",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Smallmouth bass - S-0 and C-0",
+          "species": [
+            "smallmouth_bass"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Lac Seul and all connecting waters including, but not limited to Broad (50°26'32\" N, 92°37'50\" W), Sunlight (50°29'14\" N, 92°34'17\" W), Root River, Vaughan (Whitefish Lake) and Lost Lakes, and Wenasaga River, from the first rapids upstream from Lac Seul approximately three kilometres downstream to the last group of islands.",
+      "names": [
+        "Lac Seul",
+        "Broad Lake",
+        "Sunlight Lake",
+        "Root River",
+        "Vaughan Lake",
+        "Whitefish Lake",
+        "Lost Lake",
+        "Wenasaga River"
+      ],
+      "rules": [
+        {
+          "text": "No person may possess any live fish taken by angling other than baitfish",
+          "species": [
+            "all"
+          ],
+          "type": "other",
+          "dates": null
+        },
+        {
+          "text": "Muskellunge - S-0 and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Walleye and sauger combined - S-4 and C-2; none between 46-53 centimetres, not more than 1 greater than 53 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Minnitaki (49°58'19\" N, 91°57'29\" W), Abram (50°03'33\" N,91°55'44\" W), Pelican (50°06'41\" N, 91°57'40\" W), and Botsford Lakes (50°08'19\" N, 91°39'32\" W) - including Duck Lake, Hidden Lake (50°07'26\" N, 91°44'33\" W), English River, and Rice River",
+      "names": [
+        "Minnitaki Lake",
+        "Abram Lake",
+        "Pelican Lake",
+        "Botsford Lake",
+        "Duck Lake",
+        "Hidden Lake",
+        "English River",
+        "Rice River"
+      ],
+      "rules": [
+        {
+          "text": "No person may possess any live fish taken by angling other than baitfish",
+          "species": [
+            "all"
+          ],
+          "type": "other",
+          "dates": null
+        },
+        {
+          "text": "Northern pike - open from January 1 to April 14 and the third Saturday in May to December 31",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "season",
+          "dates": "January 1 to April 14 and the third Saturday in May to December 31"
+        },
+        {
+          "text": "Walleye and sauger combined - S-4 and C-2; none between 46-53 centimetres, not more than 1 greater than 53 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Minnitaki Lake - Red Pine Bay",
+      "names": [
+        "Minnitaki Lake",
+        "Red Pine Bay"
+      ],
+      "rules": [
+        {
+          "text": "All species - S-0 and C-0; from third Saturday in May to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Minnitaki Lake (49°58'19\" N, 91°57'29\" W)",
+      "names": [
+        "Minnitaki Lake",
+        "Grassy Bay",
+        "English River",
+        "Twin Bay",
+        "Rice River",
+        "Twill Lake",
+        "Flower Lake",
+        "Twinflower Lake",
+        "Purity Lake",
+        "Parnes Lake",
+        "Twinflower Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - no fishing from April 1 to June 14 in the following areas: Grassy Bay and English River - between English Falls downstream to include all of Grassy Bay of Minnitaki Lake",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        },
+        {
+          "text": "Fish sanctuary - no fishing from April 1 to June 14 in the following areas: Twin Bay and the Rice River - including Twill Lake (49°56'38\" N, 91°59'02\" W), Flower Lake (49°56'47\" N, 91°57'19\" W), Twinflower Lake (49°56'27\" N, 91°55'44\" W .), Purity Lake, Parnes Lake (49°56'27\" N, 91°54'23\" W) and connecting streams, Twinflower Creek, and Twin Bay of Minnitaki Lake (49°57'48\" N, 91°52'56\" W) (collectively known as the Rice River) and waters extending approximately 300 m north, to the parallel of latitude 49°58’34” N, drawn across Minnitaki Lake",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Red Lake and Gullrock System - those waters upstream of Snowshoe Dam (50°54′22″ N, 93°31′05″ W) on the Chukuni River, including Red Lake (51°03′21″ N, 93°57′12″ W), Gullrock Lake (50°58′28″ N, 93°37′00″ W), Keg Lake (50°59′32″ N, 93°41′01″ W), Ranger Lake (51°03′54″ N, 93°34′33″ W), Two Island Lake (50º55′30″ N, 93º34′53″ W) and all portions of the Chukuni River in between these lakes and any waters flowing into the Red Lake/Gullrock System",
+      "names": [
+        "Red Lake",
+        "Gullrock Lake",
+        "Keg Lake",
+        "Ranger Lake",
+        "Two Island Lake",
+        "Chukuni River"
+      ],
+      "rules": [
+        {
+          "text": "Only artificial lures and 1 single-pointed barbless hook may be used while angling for lake trout",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "gear",
+          "dates": null
+        },
+        {
+          "text": "Lake trout - S-0 and C-0",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Red Lake (51°03'21\" N, 93°57'12\" W) - Fairlie Township",
+      "names": [
+        "Red Lake",
+        "Chukuni River",
+        "Hoyles Bay",
+        "Golden Creek",
+        "East Bay",
+        "Parker Creek",
+        "Ranger Lake",
+        "Ranger Creek",
+        "North Bay",
+        "Gullrock Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - no fishing from April 1 to June 14 in the following areas: Red Lake and Chukuni River - McDonough and Bateman Townships, from Little Vermilion Lake south to Red Lake, including part of Hoyles Bay",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        },
+        {
+          "text": "Fish sanctuary - no fishing from April 1 to June 14 in the following areas: Red Lake and Golden Creek - Bateman Township, from the Pine Ridge Road, south to Red Lake, including part of East Bay",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        },
+        {
+          "text": "Fish sanctuary - no fishing from April 1 to June 14 in the following areas: Red Lake and Parker Creek - Fairlie Township, from Parker Lake to Red Lake, including an unnamed bay",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        },
+        {
+          "text": "Fish sanctuary - no fishing from April 1 to June 14 in the following areas: Red Lake and Ranger Lake - Ranger Creek and part of North Bay of Gullrock Lake",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "waterbody",
+      "waterbody": "Sydney Lake Area - North Kenora Pilot Project area - Waters within boundaries of Manitoba/Ontario border to south shore of the English River System including Goshawk (50°13'07\" N, 94°48'48\" W) and Tourist (50°16'05\" N, 94°41'58\" W) lakes to Separation Rapids Bridge and South Pakwash Road to Leano Lake (50°47'10\" N, 94°26'39\" W), south boundary of Woodland Caribou Provincial Park to Manitoba/Ontario border",
+      "names": [
+        "Sydney Lake",
+        "Goshawk Lake",
+        "Tourist Lake"
+      ],
+      "rules": [
+        {
+          "text": "Regulations for all non-Canadian anglers: lake trout - S-1 and C-1",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Regulations for all non-Canadian anglers: lake whitefish - S-6 and C-6",
+          "species": [
+            "lake_whitefish"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Regulations for all non-Canadian anglers: largemouth and smallmouth bass combined - S-1 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31",
+          "species": [
+            "largemouth_bass",
+            "smallmouth_bass"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Regulations for all non-Canadian anglers: Muskellunge - S-0 and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Regulations for all non-Canadian anglers: Northern pike - S-2 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres",
+          "species": [
+            "northern_pike"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Regulations for all non-Canadian anglers: walleye and sauger combined - S-2 and C-2; not more than 1 greater than 46 centimetres",
+          "species": [
+            "walleye"
+          ],
+          "type": "limits",
+          "dates": null
+        },
+        {
+          "text": "Regulations for all non-Canadian anglers: yellow perch - S-25 and C-25",
+          "species": [
+            "yellow_perch"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Cloudlet Lake, Hooch Lake and Maskinonge Lake - refer to waterbody exceptions",
+      "names": [
+        "Cloudlet Lake",
+        "Hooch Lake",
+        "Maskinonge Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - January 1 to Friday before the third Saturday in June and December 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before the third Saturday in June and December 1 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Agimak River and Little Indian Lake - Gour Township, downstream from Sandbar Lake to the mouth of the Agimak River where it enters Indian Lake",
+      "names": [
+        "Agimak River",
+        "Little Indian Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Barnard Creek (50°06′ N, 90°51′ W) - between Fourbay Lake and Eady Lake",
+      "names": [
+        "Barnard Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Bruce Lake - from Bruce Creek at Highway 105 north to, and including, the south half of Bruce Lake",
+      "names": [
+        "Bruce Lake",
+        "Bruce Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Camp Creek and part of Indian Lake - Gour Township",
+      "names": [
+        "Camp Creek",
+        "Indian Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Cedar Lake - refer to waterbody exceptions",
+      "names": [
+        "Cedar Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "English River - from an unnamed island at Talking Falls to latitude 49°33′45″ N drawn across Franks Lake",
+      "names": [
+        "English River",
+        "Franks Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Jackfish Creek - from the outflow of Jackfish Lake to the inflow of Perrault Lake",
+      "names": [
+        "Jackfish Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Megikons River and Sowden Lake - that part downstream from confluence of Megikons River and Reba River to longitude 91°10′ W drawn through Sowden Lake",
+      "names": [
+        "Megikons River",
+        "Sowden Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Minnitaki Lake - refer to waterbody exceptions",
+      "names": [
+        "Minnitaki Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Mud Lake (50°25′25″ N, 93°14′07″ W) - Kenora District, all waters in the unsurveyed portion of the territorial District of Kenora starting from where its mouth enters Wabaskang Lake",
+      "names": [
+        "Mud Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Nelson Lake - Kenora District, from a line between the western shoreline at approximately 50°13′09″ N, 93°09′44″ W and the eastern shoreline at 50°13′05″ N, 93°09′26″ W upstream including the north part of Nelson Lake and the creek and Richmond Lake",
+      "names": [
+        "Nelson Lake",
+        "Richmond Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Ord River - Kenora District, from 50°15′22″ N, 93°01′40″ W upstream to the top of first set of rapids at 50°12′55″ N, 93°01′08″ W",
+      "names": [
+        "Ord River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Pakwash Lake - Fisherman’s Bay",
+      "names": [
+        "Pakwash Lake",
+        "Fisherman’s Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Perrault Falls and Wabaskang Lake - Town of Perrault Falls, between Highway 105 bridge and a point 500 metres northeast of the bridge",
+      "names": [
+        "Wabaskang Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Puzzle Bay of Ord Lake - south of the narrows at latitude 50°08′18″ N",
+      "names": [
+        "Puzzle Bay",
+        "Ord Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Red Lake - refer to waterbody exceptions",
+      "names": [
+        "Red Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Richmond Lake - Kenora District",
+      "names": [
+        "Richmond Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Savant Lake (North Arm) (50°28′ N, 90°25′ W) - Savant Township",
+      "names": [
+        "Savant Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Troutlake River - from the top of Whitefish Falls to a point 2 kilometres downstream where the river intersects Latitude 50°52′ N",
+      "names": [
+        "Troutlake River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Vermilion River - and tributaries between Elbow Lake and Expanse Lake",
+      "names": [
+        "Vermilion River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Wenasaga River - from the first rapids upstream from Lac Seul approximately 3 kilometres downstream to the last group of islands",
+      "names": [
+        "Wenasaga River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from April 1 to June 14",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "April 1 to June 14"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Root River - between latitudes 50°42′30″ N, and 50°52′30″ N",
+      "names": [
+        "Root River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from January 1 to June 14 and September 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to June 14 and September 1 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Root River (Adamhay River) - between latitudes 50°39′00″ N and 50°42′30″ N",
+      "names": [
+        "Root River",
+        "Adamhay River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from January 1 to June 14 and December 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to June 14 and December 1 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Vaughan Lake (Whitefish Lake) (50°13′ N, 92°22′ W)",
+      "names": [
+        "Vaughan Lake",
+        "Whitefish Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - from January 1 to June 14 and December 1 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to June 14 and December 1 to December 31"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

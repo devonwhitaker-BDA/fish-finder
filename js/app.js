@@ -5,6 +5,7 @@ import {
   getWeather, searchPlace, WEATHER_CODES, compass,
 } from './services.js';
 import { findSpots } from './spots.js';
+import { loadZoneExceptions, matchEntries, evaluate, areaEntries } from './exceptions.js';
 import { solunar, phaseEmoji, rateConditions } from './solunar.js';
 
 const $ = (id) => document.getElementById(id);
@@ -198,37 +199,77 @@ function renderLocation() {
 }
 
 // ---------- Regulations ----------
+const statusIcon = (st) => (st === 'open' ? '✅' : st === 'closed' ? '⛔' : st === 'release' ? '↩️' : 'ℹ️');
+const statusPill = (st) => `<span class="status ${st.status}">${statusIcon(st.status)} ${esc(st.label)}</span>`;
+
 async function renderRegs() {
   const sp = state.species;
-  if (!state.zone) {
+  const zone = state.zone;
+  if (!zone) {
     show('regs', '<p>This point is not inside an Ontario Fisheries Management Zone. Pick a spot in Ontario.</p>');
     return;
   }
-  let regs;
-  try { regs = await loadRegulations(); } catch (e) { show('regs', `<p>${esc(e.message)}</p>`); return; }
-  const z = regs.zones[String(state.zone)];
+  let regs; let exc;
+  try { [regs, exc] = await Promise.all([loadRegulations(), loadZoneExceptions(zone)]); } catch (e) { show('regs', `<p>${esc(e.message)}</p>`); return; }
+  if (zone !== state.zone || sp !== state.species) return; // a newer request replaced this one
+  const z = regs.zones[String(zone)];
   const r = z?.species?.[sp.regKey];
-  const link = `<div class="links"><a href="${zoneUrl(state.zone)}" target="_blank" rel="noopener">Full FMZ ${state.zone} rules &amp; exceptions ↗</a><a href="https://www.lioapplications.lrc.gov.on.ca/fishonline/Index.html?viewer=FishONLine.FishONLine&locale=en-US" target="_blank" rel="noopener">Fish ON-Line ↗</a></div>`;
-  if (!r) {
-    show('regs', `<p><b>${esc(sp.name)}</b> has no zone-wide entry for FMZ ${state.zone}. It may not be present in this zone (closed to fishing) — check the official page.</p>${link}`);
-    return;
+  const lake = state.lake;
+  const ev = lake ? evaluate(matchEntries(exc, lake.names || [lake.name]), sp.regKey) : null;
+  const link = `<div class="links"><a href="${zoneUrl(zone)}" target="_blank" rel="noopener">Full FMZ ${zone} rules ↗</a><a href="https://www.lioapplications.lrc.gov.on.ca/fishonline/Index.html?viewer=FishONLine.FishONLine&locale=en-US" target="_blank" rel="noopener">Fish ON-Line ↗</a></div>`;
+
+  // Headline status: a lake rule beats the zone-wide rule; an active sanctuary beats both.
+  const zoneSt = r ? seasonStatus(r.season) : null;
+  let headline = ev?.season || zoneSt;
+  let source = ev?.season ? `Lake-specific rule for ${lake.name}` : `FMZ ${zone} zone-wide rule`;
+  if (ev?.sanctuaryNow.length) {
+    headline = { status: 'closed', label: 'No fishing today — closure or sanctuary' };
+    source = 'Applies to part or all of this water — see the rules below';
   }
-  const st = seasonStatus(r.season);
-  const lim = summarizeLimits(r.limits);
-  const trout = ['lake_trout', 'brook_trout', 'rainbow_trout', 'brown_trout', 'splake', 'pacific_salmon', 'atlantic_salmon'].includes(sp.regKey);
-  show('regs', `
-    <p><span class="status ${st.status}">${st.status === 'open' ? '✅' : st.status === 'closed' ? '⛔' : st.status === 'release' ? '↩️' : 'ℹ️'} ${esc(st.label)}</span></p>
-    <p class="muted">FMZ ${state.zone} · ${esc(r.heading)} · ${regs.year} rules</p>
-    <dl class="kv">
-      <dt>Season</dt><dd>${esc(r.season)}</dd>
-      <dt>Sport licence</dt><dd>${lim.sport != null ? `<span class="big">${lim.sport}</span> per day` : '—'}</dd>
-      <dt>Conservation</dt><dd>${lim.conservation != null ? `<span class="big">${lim.conservation}</span> per day` : '—'}</dd>
-      <dt>Size rules</dt><dd>${lim.notes.length ? lim.notes.map(esc).join('<br>') : 'No zone-wide size limit'}</dd>
-    </dl>
-    <p><b>Full limit text:</b> ${esc(r.limits || 'Closed — no harvest')}</p>
-    ${trout && z.aggregateTroutSalmon ? `<p class="muted">Trout &amp; salmon combined: ${esc(z.aggregateTroutSalmon)}</p>` : ''}
-    ${state.lake ? `<div class="warn-box">⚠️ <b>${esc(state.lake.name)}</b> may have its own waterbody exception, sanctuary or slot limit. Search the lake name on the FMZ ${state.zone} page before keeping fish.</div>` : ''}
-    ${link}`);
+
+  const parts = [];
+  if (headline) parts.push(`<p>${statusPill(headline)}</p><p class="muted">${esc(source)} · ${regs.year} rules</p>`);
+  if (ev?.ambiguous) parts.push('<div class="warn-box">⚠️ Different sections of this water have different rules. Check which description below matches where you are fishing.</div>');
+
+  if (r) {
+    const lim = summarizeLimits(r.limits);
+    const trout = ['lake_trout', 'brook_trout', 'rainbow_trout', 'brown_trout', 'splake', 'pacific_salmon', 'atlantic_salmon'].includes(sp.regKey);
+    const overridden = ev?.limits.length > 0 || !!ev?.season;
+    parts.push(`
+      <h3>${overridden ? 'Zone-wide rules (lake rules below replace these where they differ)' : 'Season & limits'}</h3>
+      <dl class="kv">
+        <dt>Season</dt><dd>${esc(r.season)}${ev?.season ? ' <span class="muted">(zone-wide)</span>' : ''}</dd>
+        <dt>Sport licence</dt><dd>${lim.sport != null ? `<span class="big">${lim.sport}</span> per day` : '—'}</dd>
+        <dt>Conservation</dt><dd>${lim.conservation != null ? `<span class="big">${lim.conservation}</span> per day` : '—'}</dd>
+        <dt>Size rules</dt><dd>${lim.notes.length ? lim.notes.map(esc).join('<br>') : 'No zone-wide size limit'}</dd>
+      </dl>
+      <p><b>Full limit text:</b> ${esc(r.limits || 'Closed — no harvest')}</p>
+      ${trout && z.aggregateTroutSalmon ? `<p class="muted">Trout &amp; salmon combined: ${esc(z.aggregateTroutSalmon)}</p>` : ''}`);
+  } else {
+    parts.push(`<p><b>${esc(sp.name)}</b> has no zone-wide entry for FMZ ${zone}, which usually means it is not present in this zone and closed to fishing${ev?.entries.length ? ' — except where a lake rule below opens it' : ''}.</p>`);
+  }
+
+  if (lake) {
+    if (!exc) {
+      parts.push(`<div class="warn-box">⚠️ Lake-specific rules for FMZ ${zone} aren't loaded. Search <b>${esc(lake.name)}</b> on the official FMZ page before keeping fish.</div>`);
+    } else if (ev.entries.length) {
+      parts.push(`<h3>Lake-specific rules for ${esc(lake.name)}</h3>` + ev.entries.map((e) => `
+        <div class="exc">
+          <p class="exc-where"><span class="chip">${e.section === 'sanctuary' ? 'Fish sanctuary' : e.section === 'species' ? 'Species exception' : e.section === 'bait' ? 'Bait restriction' : 'Waterbody exception'}</span> ${esc(e.waterbody)}</p>
+          <ul class="tight">${e.rules.map((ru) => `<li>${esc(ru.text)}${ru.status ? ` <span class="status ${ru.status.status} mini">${esc(ru.status.label)}</span>` : ''}</li>`).join('')}</ul>
+        </div>`).join(''));
+    } else {
+      parts.push(`<p class="muted">✓ No lake-specific rules for ${esc(sp.name.toLowerCase())} found for <b>${esc(lake.name)}</b> in FMZ ${zone} — zone-wide rules apply. Matching is by lake name, so double-check if the lake goes by another name.</p>`);
+    }
+  }
+  const areas = areaEntries(exc, sp.regKey);
+  if (areas.length) {
+    parts.push(`<details class="area-rules"><summary>Area-wide rules in FMZ ${zone} that may apply (${areas.length})</summary>` +
+      areas.map((e) => `<div class="exc"><p class="exc-where">${esc(e.waterbody)}</p><ul class="tight">${e.rules.map((ru) => `<li>${esc(ru.text)}</li>`).join('')}</ul></div>`).join('') +
+      '</details>');
+  }
+  parts.push(link);
+  show('regs', parts.join(''));
 }
 
 // ---------- Lake & stocking ----------

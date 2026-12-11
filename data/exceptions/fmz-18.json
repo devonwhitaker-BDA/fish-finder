@@ -1,0 +1,818 @@
+{
+  "zone": 18,
+  "year": 2026,
+  "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-18",
+  "entries": [
+    {
+      "section": "species",
+      "waterbody": "Ashden Lake (Ashby White Lake) (45°08′59″ N, 77°22′00″ W)",
+      "names": [
+        "Ashden Lake",
+        "Ashby White Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Big Ohlmann (45°03′18″ N, 77°00′23″ W)",
+      "names": [
+        "Big Ohlmann"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Camp Lake (45°04′54″ N, 76°57′39″ W)",
+      "names": [
+        "Camp Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Freen Lake (44°45′25″ N, 77°44′53″ W)",
+      "names": [
+        "Freen Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Grimsthorpe Lake (44°52′29″ N, 77°23′29″ W)",
+      "names": [
+        "Grimsthorpe Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Hungry Lake (44°48′23″ N, 76°53′18″ W)",
+      "names": [
+        "Hungry Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Little Green Lake (44°57′37″ N, 76°53′06″ W)",
+      "names": [
+        "Little Green Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Long Mallory Lake (44°59′59″ N, 77°09′48″ W)",
+      "names": [
+        "Long Mallory Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Long Schooner Lake (45°06′15″ N, 76°58′41″ W)",
+      "names": [
+        "Long Schooner Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Loughborough Lake (44°27′00″ N, 76°25′00″ W)",
+      "names": [
+        "Loughborough Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Mackie Lake (45°04′38″ N, 76°59′18″ W)",
+      "names": [
+        "Mackie Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Potspoon Lake (44°36′13″ N, 76°34′56″ W)",
+      "names": [
+        "Potspoon Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Redhorse Lake (44°32′21″ N, 76°05′02″ W)",
+      "names": [
+        "Redhorse Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Reid Lake (45°04′15″ N, 76°55′59″ W)",
+      "names": [
+        "Reid Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Round Schooner Lake (45°07′12″ N, 76°59′14″ W)",
+      "names": [
+        "Round Schooner Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Shabomeka Lake (44°53′33″ N, 77°08′10″ W)",
+      "names": [
+        "Shabomeka Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Silver Lake (44°49′48″ N, 76°35′46″ W)",
+      "names": [
+        "Silver Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Simpson Lake (45°09′24″ N, 77°24′13″ W)",
+      "names": [
+        "Simpson Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Trout Lake (45°08′58″ N, 77°26′08″ W)",
+      "names": [
+        "Trout Lake"
+      ],
+      "rules": [
+        {
+          "text": "Lake trout (Additional fishing opportunities) - Season: open all year",
+          "species": [
+            "lake_trout"
+          ],
+          "type": "season",
+          "dates": "open all year"
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Moira Lake (44°29′14″ N, 77°27′13″ W) - Huntingdon Township",
+      "names": [
+        "Moira Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 102 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Moira River - from the first dam above Lake Ontario (City of Belleville) upstream to Highway 7",
+      "names": [
+        "Moira River"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 102 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Stoco Lake (44°28′15″ N, 77°17′29″ W)",
+      "names": [
+        "Stoco Lake"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 102 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Rideau River",
+      "names": [
+        "Rideau River"
+      ],
+      "rules": [
+        {
+          "text": "Muskellunge - Limits: S-1; must be greater than 112 centimetres, and C-0",
+          "species": [
+            "muskellunge"
+          ],
+          "type": "limits",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "species",
+      "waterbody": "Lancaster and Charlottenburgh Townships (South Glengarry Township) and the City of Cornwall - all waters",
+      "names": [],
+      "rules": [
+        {
+          "text": "Yellow perch - Season: January 1 to March 31 and second Saturday in May to December 31",
+          "species": [
+            "yellow_perch"
+          ],
+          "type": "season",
+          "dates": "January 1 to March 31 and second Saturday in May to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Big Rideau Lake - Bastard and Burgess Townships, The Bog and Long Island",
+      "names": [
+        "Big Rideau Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Newboro Lake - North Crosby and South Crosby Townships, Old Iron Mine Bay",
+      "names": [
+        "Newboro Lake",
+        "Old Iron Mine Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Newboro Lake - South Crosby Township, The Bog",
+      "names": [
+        "Newboro Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Opinicon Lake - Storrington Township, Darlings Bay",
+      "names": [
+        "Opinicon Lake",
+        "Darlings Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Opinicon Lake - South Crosby Township, Murphy Bay",
+      "names": [
+        "Opinicon Lake",
+        "Murphy Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Sand Lake - South Crosby Township, Freeman’s Bay",
+      "names": [
+        "Sand Lake",
+        "Freeman’s Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Westport Pond - North Crosby Township",
+      "names": [
+        "Westport Pond"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "White Lake - Olden Township",
+      "names": [
+        "White Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Whitefish Lake - South Crosby Township, Jones Falls Bay",
+      "names": [
+        "Whitefish Lake",
+        "Jones Falls Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - closed all year",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "closed all year"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Lingham Lake - Grimsthorpe Township",
+      "names": [
+        "Lingham Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - January 1 to Friday before third Saturday in June and December 16 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before third Saturday in June and December 16 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Sand Lake - North Crosby Township, that part lying in Lots 15 and 16 in Concession 9 and Lot 15 in Concession 8, and the waters of the river flowing between Wolfe Lake and Sand Lake",
+      "names": [
+        "Sand Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - January 1 to Friday before third Saturday in June and December 16 to December 31",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "January 1 to Friday before third Saturday in June and December 16 to December 31"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Christie Lake - in Lot 3, Concession 3 (Bathurst Township) and the Tay River from Christie Lake downstream to the bridge at Lot 7, Concession 2 (Bathurst Township)",
+      "names": [
+        "Christie Lake",
+        "Tay River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Crotch Lake and Mississippi River - Palmerston Township, from Sidedam Rapids to north shore of Skull Island including McLean’s Bay",
+      "names": [
+        "Crotch Lake",
+        "Mississippi River",
+        "McLean’s Bay"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Dalhousie Lake and Mississippi River - Dalhousie Township, within a 300 metres radius of the bridge of the Township road crossing the Mississippi River where it enters Dalhousie Lake",
+      "names": [
+        "Dalhousie Lake",
+        "Mississippi River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Hoople Creek - Osnabruck Township",
+      "names": [
+        "Hoople Creek"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Indian River and Clayton Lake - within a 300 metres radius of the Command Bridge crossing the Indian River where it enters Clayton Lake (Lanark Township)",
+      "names": [
+        "Indian River",
+        "Clayton Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Mississippi River - Drummond Township, from 240.8 metres west of Main Street in Innisville to Mississippi Lake",
+      "names": [
+        "Mississippi River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Mississippi River - Pakenham Township, between the falls in the Town of Almonte and upstream side of bridge on Lanark County Road 20",
+      "names": [
+        "Mississippi River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "Raisin River - those portions of the river in the Village of Martintown and Lot 43, Concession 1, north side of Raisin River (Charlottenburgh Township)",
+      "names": [
+        "Raisin River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "South Nation River - Cambridge Township, Coupal’s dam in Casselman downstream to the westerly limit of Lot 11, Concession 5",
+      "names": [
+        "South Nation River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "South Nation River - Hamlet of Crysler in Finch Township",
+      "names": [
+        "South Nation River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "South Nation River - North Plantagenet Township, between north side of Concession 4 and a point 30.5 metres upstream of C.P.R. right-of-way located south of Station Street",
+      "names": [
+        "South Nation River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    },
+    {
+      "section": "sanctuary",
+      "waterbody": "South Nation River - Village of Chesterville in Winchester Township",
+      "names": [
+        "South Nation River"
+      ],
+      "rules": [
+        {
+          "text": "Fish sanctuary - No fishing - March 1 to Friday before second Saturday in May",
+          "species": [
+            "all"
+          ],
+          "type": "sanctuary",
+          "dates": "March 1 to Friday before second Saturday in May"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Page has no \"Waterbody exceptions\" section for Zone 18 (only species exceptions and fish sanctuaries); none transcribed."
+  ]
+}
