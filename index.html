@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fish Finder Ontario</title>
+  <meta name="description" content="Pick a fish: get your Ontario zone regulations, lake stocking history, catch reports, weather, solunar times, depth charts, best spots, lures and techniques.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎣</text></svg>">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span aria-hidden="true">🎣</span> Fish Finder <small>Ontario</small></div>
+    <div class="controls">
+      <label class="field">
+        <span>Target fish</span>
+        <select id="species"></select>
+      </label>
+      <label class="field">
+        <span>Season</span>
+        <select id="season"></select>
+      </label>
+      <label class="field small">
+        <span>Water °C <em>(optional)</em></span>
+        <input id="waterTemp" type="number" step="0.5" min="0" max="35" placeholder="auto">
+      </label>
+      <form id="searchForm" class="field grow" role="search">
+        <span>Lake or place</span>
+        <div class="search-row">
+          <input id="search" type="search" placeholder="e.g. Lake Simcoe, Rice Lake, Kawartha…" autocomplete="off">
+          <button type="submit" class="btn">Search</button>
+          <button type="button" id="gpsBtn" class="btn primary" title="Use my GPS location">📍 My location</button>
+        </div>
+        <ul id="searchResults" class="search-results" hidden></ul>
+      </form>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="map-wrap">
+      <div id="map" aria-label="Fishing chart"></div>
+      <div class="map-actions">
+        <button id="spotsBtn" class="btn primary">🎯 Find best spots in view</button>
+        <span id="mapHint" class="hint">Tap the map, search a lake or use GPS to start.</span>
+      </div>
+    </section>
+
+    <aside class="panels" id="panels">
+      <div id="welcome" class="card welcome">
+        <h2>How it works</h2>
+        <ol>
+          <li>Choose the fish you want to catch.</li>
+          <li>Use <b>📍 My location</b>, search a lake, or tap the map.</li>
+          <li>Get the rules for that Fisheries Management Zone, the lake's stocking history and confirmed species, nearby catch reports, weather &amp; feeding times — then tap <b>🎯 Find best spots</b> to score the depth chart.</li>
+        </ol>
+      </div>
+
+      <section class="card" id="locCard" hidden>
+        <h2>📍 Location</h2>
+        <div id="locBody"></div>
+      </section>
+
+      <section class="card" id="regsCard" hidden>
+        <h2>📜 Regulations</h2>
+        <div id="regsBody"></div>
+      </section>
+
+      <section class="card" id="lakeCard" hidden>
+        <h2>🏞️ Lake info &amp; stocking</h2>
+        <div id="lakeBody"></div>
+      </section>
+
+      <section class="card" id="wxCard" hidden>
+        <h2>🌤️ Weather &amp; feeding times</h2>
+        <div id="wxBody"></div>
+      </section>
+
+      <section class="card" id="spotsCard" hidden>
+        <h2>🎯 Best spots</h2>
+        <div id="spotsBody"></div>
+      </section>
+
+      <section class="card" id="tacticsCard" hidden>
+        <h2>🪝 Lures &amp; techniques</h2>
+        <div id="tacticsBody"></div>
+      </section>
+
+      <section class="card" id="reportsCard" hidden>
+        <h2>📸 Catch reports nearby</h2>
+        <div id="reportsBody"></div>
+      </section>
+
+      <footer class="disclaimer">
+        Regulations are the zone-wide rules transcribed from the
+        <a href="https://www.ontario.ca/document/ontario-fishing-regulations-summary" target="_blank" rel="noopener">2026 Ontario Fishing Regulations Summary</a>.
+        Waterbody exceptions, sanctuaries and in-season changes are not included — always confirm on the official page and
+        <a href="https://www.ontario.ca/page/fishing-notices-and-updates" target="_blank" rel="noopener">notices</a> before you keep a fish.
+        Depth contours are MNR fish-habitat data and must never be used for navigation.
+        Contains information licensed under the
+        <a href="https://www.ontario.ca/page/open-government-licence-ontario" target="_blank" rel="noopener">Open Government Licence – Ontario</a>.
+      </footer>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/esri-leaflet@3.0.12/dist/esri-leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/suncalc@1.9.0/suncalc.js" crossorigin=""></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

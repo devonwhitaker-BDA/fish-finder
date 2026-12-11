@@ -1,0 +1,12 @@
+{
+  "name": "fish-finder-ontario",
+  "version": "0.1.0",
+  "description": "Pick a fish, get Ontario regulations for your zone, lake stocking history, weather, solunar times, depth charts and the best spots, lures and techniques.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/"
+  },
+  "license": "MIT"
+}

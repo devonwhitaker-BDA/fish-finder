@@ -1,0 +1,1716 @@
+{
+  "year": 2026,
+  "source": "Ontario Fishing Regulations Summary 2026",
+  "zones": {
+    "1": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-1",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "Open all year",
+          "limits": "S-4 and C-2; not more than one greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "Open all year",
+          "limits": "S-6; not more than two greater than 61 centimetres, of which not more than one greater than 86 centimetres, and C-2; not more than one greater than 61 centimetres, none greater than 86 centimetres"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "Open all year",
+          "limits": "S-3 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "January 1 to September 30",
+          "limits": "S-5 and C-2; not more than one greater than 40 centimetres"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "Open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "Open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "January 1 to April 30 and July 1 to December 31",
+          "limits": "S-0 and C-0"
+        }
+      },
+      "error": null
+    },
+    "2": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-2",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than one greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-4 and C-2; none between 70 centimetres to 90 centimetres, not more than one greater than 90 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 91 centimetres and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "S-2; not more than one greater than 56 centimetres from September 1 to September 30, no size limit rest of season and C-1; any size"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "January 1 to Labour Day",
+          "limits": "S-5 and C-2; not more than one greater than 30 centimetres"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "January 1 to April 30 and July 1 to December 31",
+          "limits": "S-0 and C-0"
+        }
+      },
+      "error": null
+    },
+    "3": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-3",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than one greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-6; not more than 2 greater than 61 centimetres, of which not more than one greater than 86 centimetres, and C-2; not more than one greater than 61 centimetres, none greater than 86 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "S-3 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "January 1 to September 15",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "January 1 to April 15 and July 1 to December 31",
+          "limits": "S-0 and C-0"
+        }
+      },
+      "error": null
+    },
+    "4": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-4",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-4 and C-2; none between 70-90 centimetres, not more than 1 greater than 90 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-2 and C-1; must be less than 35 centimetres from January 1 to June 30 and December 1 to December 31, S-4 and C-2; no size limit from July 1 to November 30"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 102 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "S-2; not more than 1 greater than 56 centimetres, and C-1; no size limit"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "January 1 to Labour Day",
+          "limits": "S-5 and C-2; not more than 1 greater than 30 centimetres"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-15 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "5": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-5",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "Ontario and Canadian residents: S-4 and C-2; not more than 1 greater than 46 centimetres. Non-Canadian residents: Daily catch and retain limit: S-2 and C-2; not more than 1 greater than 46 centimetres; Possession limit: S-4 and C-2; not more than 1 greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-4 and C-2; none greater than 75 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-4 and C-2; must be less than 35 centimetres from January 1 to June 30"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-4 and C-2; must be less than 35 centimetres from January 1 to June 30"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 102 centimetres and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "Ontario and Canadian residents: S-2; not more than 1 greater than 56 centimetres from September 1 to September 30, and C-1; no size limit. Non-Canadian residents: Daily catch and retain limit: S-1 and C-1, no size limit; Possession limit: S-2, not more than 1 greater than 56 centimetres from September 1 to September 30, and C-1, no size limit"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-10 and C-5"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "6": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-6",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-4 and C-2; not more than 1 greater than or equal to 70 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-4 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-4 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 91 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "S-2; not more than 1 greater than 56 centimetres from September 1 to September 30, no size limit the rest of the season and C-1; no size limit"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "fourth Saturday in April to Labour Day",
+          "limits": "S-5 and C-2; not more than 1 greater than 30 centimetres"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-15 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "7": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-7",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-6; not more than two greater than 61 centimetres, of which not more than 1 greater than 86 centimetres, and C-2; not more than 1 greater than 61 centimetres, none greater than 86 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "closed all year",
+          "limits": null
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "S-2 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "January 1 to Labour Day",
+          "limits": "S-5; not more than 2 greater than 30 centimetres, of which not more than 1 greater than 40 centimetres, and C-2; not more than 1 greater than 30 centimetres, of which none greater than 40 centimetres"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-25 and C-12"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "8": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-8",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-6; not more than 2 greater than 61 centimetres, of which not more than 1 greater than 86 centimetres, and C-2; not more than 1 greater than 61 centimetres, none greater than 86 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "February 15 to March 15 and third Saturday in May to September 30",
+          "limits": "S-3 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "January 1 to September 15",
+          "limits": "S-5 and C-2"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-25 and C-12"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "January 1 to April 30 and July 1 to December 31",
+          "limits": "S-0 and C-0"
+        }
+      },
+      "error": null
+    },
+    "9": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-9",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to April 14 and third Saturday in May to December 31",
+          "limits": "S-2 and C-1"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-4 and C-2; none between 70–90 centimetres, not more than 1 greater than 90 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 137 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "S-3 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "fourth Saturday in April to Labour Day",
+          "limits": "S-1; must be greater than 56 centimetres, and C-0"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "January 1 to September 30",
+          "limits": "S-3 and C-1"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-25 and C-12"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "10": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-10",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to the third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; none greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-6; not more than 1 greater than 61 centimetres, none greater than 86 centimetres, and C-2; none greater than 61 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "third Saturday in June to November 30",
+          "limits": "S-6 and C-3"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "third Saturday in June to November 30",
+          "limits": "S-6 and C-3"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 122 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to Labour Day",
+          "limits": "S-2; not more than 1 greater than 40 centimetres, and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "January 1 to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-2 and C-1"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "January 1 to September 30",
+          "limits": "S-1 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "11": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-11",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; none between 43-60 centimetres, not more than 1 greater than 60 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "January 1 to third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-6; not more than two greater than 61 centimetres, of which not more than 1 is greater than 86 centimetres and C-2; not more than 1 greater than 61 centimetres, none greater than 86 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "January 1 to third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "January 1 to third Sunday in March and third Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 122 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "February 15 to third Sunday in March and third Saturday in May to Labour Day",
+          "limits": "S-2; not more than 1 greater than 40 centimetres, and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "February 15 to September 30",
+          "limits": "S-5; not more than 1 greater than 31 centimetres, and C-2; none greater than 31 centimetres"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "closed all year",
+          "limits": null
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "12": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-12",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to March 31 and Friday before third Saturday in May to December 31",
+          "limits": "S-5 and C-2; must be less than 40 centimetres from March 1 to June 15"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "January 1 to March 31 and Friday before third Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "Friday before fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "Friday before fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "Friday before third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 137 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout and splake",
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1; must be greater than 45 centimetres"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "rainbow_trout": {
+          "heading": "Brown trout and rainbow trout",
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "brown_trout": {
+          "heading": "Brown trout and rainbow trout",
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Lake trout and splake",
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1; must be greater than 45 centimetres"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "Friday before fourth Saturday in April to September 30",
+          "limits": "S-1 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "no limit"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "13": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-13",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-4 and C-2"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 102 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30 and December 1 to December 31",
+          "limits": "S-2 and C-1"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-2 and C-1"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "14": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-14",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to March 1 and May 1 to December 31",
+          "limits": "S-2; in one day, possession limit of four, none between 41-56 centimetres, not more than one greater than 56 centimetres, and C-1; in one day, possession limit of two, none between 41-56 centimetres, not more than one greater than 56 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "January 1 to March 1 and May 1 to December 31",
+          "limits": "S-2; in one day, possession limit of four, not more than one greater than 86 centimetres, and C-1; in one day, possession limit of two, not more than one greater than 86 centimetres"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-3 and C-1"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-3 and C-1"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 137 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30 and December 1 to December 31",
+          "limits": "S-2 and C-1"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-2 and C-1"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-25; in one day, possession limit of 50, and C-12; in one day, possession limit of 25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_herring": {
+          "heading": "Lake herring (cisco)",
+          "season": "open all year",
+          "limits": "S-25 and C-12"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "15": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-15",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to March 15 and third Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "January 1 to March 31 and third Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "1st Saturday in June to December 15",
+          "limits": "S-1; must be greater than 91 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "S-2 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "January 1 to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "closed all year",
+          "limits": null
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "16": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to March 15 and second Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 46 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "January 1 to March 31 and second Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "first Saturday in June to December 15",
+          "limits": "S-1; must be greater than 91 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30",
+          "limits": "S-2 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-0 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "17": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-17",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "second Saturday in May to November 15",
+          "limits": "S-4 and C-1; must be between 35-50 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "1st Saturday in June to December 15",
+          "limits": "S-1; must be greater than 112 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-3 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-2 and C-1"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "fourth Saturday in April to September 30",
+          "limits": "S-0 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-300; only 30 may be greater than 18 centimetres, and C-15"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "fourth Saturday in April to November 15",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "fourth Saturday in April to November 15",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "18": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-18",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to March 1 and second Saturday in May to December 31",
+          "limits": "S-4 and C-2; must be between 40-50 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "January 1 to March 31 and second Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "1st Saturday in June to December 15",
+          "limits": "S-1; must be greater than 91 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "fourth Saturday in May to September 8",
+          "limits": "S-2 and C-1"
+        },
+        "brook_trout": {
+          "heading": "Brook trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "splake": {
+          "heading": "Splake",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "closed all year",
+          "limits": null
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-300; only 30 may be greater than 18 centimetres, and C-15"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "19": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-19",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "open all year",
+          "limits": "S-6 and C-2"
+        },
+        "smallmouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth and smallmouth bass combined",
+          "season": "fourth Saturday in June to November 30",
+          "limits": "S-6 and C-2"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "first Saturday in June to December 15",
+          "limits": "S-1; must be greater than 112 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30 and December 1 to December 31",
+          "limits": "S-3 and C-1"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "open all year",
+          "limits": "S-1 and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50; in one day, possession limit of 100, and C-25; in one day, possession limit of 50"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-100 and C-50"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    },
+    "20": {
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-20",
+      "aggregateTroutSalmon": "S-5 and C-2; total daily catch and possession limit for all trout and salmon species combined",
+      "species": {
+        "walleye": {
+          "heading": "Walleye and sauger combined",
+          "season": "January 1 to March 1 and first Saturday in May to December 31",
+          "limits": "S-4 and C-2; not more than 1 greater than 63 centimetres"
+        },
+        "northern_pike": {
+          "heading": "Northern pike",
+          "season": "January 1 to March 31 and first Saturday in May to December 31",
+          "limits": "S-6 and C-2"
+        },
+        "smallmouth_bass": {
+          "heading": "Smallmouth bass",
+          "season": "Early season catch and release: January 1 to May 10; Regular season: first Saturday in July to December 31",
+          "limits": "Early season catch and release: S-0 and C-0; Regular season: S-6 and C-2; Aggregate bass limits apply (S-6 and C-2)"
+        },
+        "largemouth_bass": {
+          "heading": "Largemouth bass",
+          "season": "Early season catch and release: January 1 to May 10; Regular season: third Saturday in June to December 31",
+          "limits": "Early season catch and release: S-0 and C-0; Regular season: S-6 and C-2; Aggregate bass limits apply (S-6 and C-2)"
+        },
+        "muskellunge": {
+          "heading": "Muskellunge",
+          "season": "third Saturday in June to December 15",
+          "limits": "S-1; must be greater than 137 centimetres, and C-0"
+        },
+        "lake_trout": {
+          "heading": "Lake trout",
+          "season": "January 1 to September 30 and December 1 to December 31",
+          "limits": "S-3 and C-1"
+        },
+        "rainbow_trout": {
+          "heading": "Rainbow trout",
+          "season": "open all year",
+          "limits": "S-2 and C-1"
+        },
+        "brown_trout": {
+          "heading": "Brown trout",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "pacific_salmon": {
+          "heading": "Pacific salmon",
+          "season": "open all year",
+          "limits": "S-5 and C-2"
+        },
+        "atlantic_salmon": {
+          "heading": "Atlantic salmon",
+          "season": "open all year",
+          "limits": "S-1; must be greater than 63 centimetres, and C-0"
+        },
+        "yellow_perch": {
+          "heading": "Yellow perch",
+          "season": "open all year",
+          "limits": "S-50 and C-25"
+        },
+        "crappie": {
+          "heading": "Crappie",
+          "season": "open all year",
+          "limits": "S-30 and C-10"
+        },
+        "sunfish": {
+          "heading": "Sunfish",
+          "season": "open all year",
+          "limits": "S-100 and C-50"
+        },
+        "lake_whitefish": {
+          "heading": "Lake whitefish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "channel_catfish": {
+          "heading": "Channel catfish",
+          "season": "open all year",
+          "limits": "S-12 and C-6"
+        },
+        "lake_sturgeon": {
+          "heading": "Lake sturgeon",
+          "season": "closed all year",
+          "limits": null
+        }
+      },
+      "error": null
+    }
+  }
+}

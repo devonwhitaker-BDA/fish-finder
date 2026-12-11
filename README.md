@@ -1,0 +1,67 @@
+# 🎣 Fish Finder Ontario
+
+Pick the fish you want to catch, then use your GPS, search for a lake or tap the map. The app shows you:
+
+| Panel | What you get | Source (live) |
+|---|---|---|
+| 📍 **Location** | Lake name and **Fisheries Management Zone** (FMZ 1–20) | Ontario LIO open data |
+| 📜 **Regulations** | Season status today (open, closed until a date, or catch-and-release only), Sport and Conservation licence limits, size and slot rules | 2026 Ontario Fishing Regulations Summary (bundled) |
+| 🏞️ **Lake info & stocking** | Area, max/mean depth, water clarity, cold/cool/warm type, whether MNR has recorded your fish in the lake, the lake's **stocking history**, and **nearby lakes stocked** with your fish | MNR Aquatic Resource Areas and MNR fish stocking data |
+| 🌤️ **Weather & feeding times** | Temperature, wind, barometric pressure and its trend, sunrise/sunset, moon phase, solunar major/minor periods and a 1–5★ fishing outlook | Open-Meteo, SunCalc |
+| 🎯 **Best spots** | Ranked spots on the depth chart, chosen by depth match for the season, drop-off steepness and wind direction | MNR bathymetry contours |
+| 🪝 **Lures & techniques** | Target depth, where to look, lures and bait, techniques, plus adjustments for today's conditions and water clarity | Built-in species guide |
+| 📸 **Catch reports** | Recent photo records of your fish nearby (many are anglers' catches), plus links to web, video and Reddit reports | iNaturalist |
+
+The map layers include street, satellite and topo base maps, MNR lake depth contours, FMZ boundaries, Great Lakes depth (CHS NONNA) and OpenSeaMap navigation marks.
+
+## Run it
+
+You need [Node.js](https://nodejs.org) 18 or newer. There are no dependencies to install.
+
+```powershell
+npm start
+```
+
+Then open http://localhost:8000. GPS works on `localhost` or over HTTPS.
+
+Any static web host will also work (GitHub Pages, Netlify and so on). All the data APIs allow browser requests, so the app needs no backend.
+
+```powershell
+npm test
+```
+
+The tests check that every season string in the regulations data parses, the 2026 calendar dates, and the spot scoring.
+
+## Project layout
+
+```
+index.html            page shell (Leaflet, esri-leaflet and SunCalc come from a CDN)
+css/styles.css        dark, mobile-friendly UI
+js/app.js             UI and map wiring
+js/services.js        live data: zones, lakes, contours, stocking, iNaturalist, weather, search
+js/regs.js            regulations loader and season-date parser ("Friday before third Saturday in May")
+js/spots.js           best-spot scoring from depth contours
+js/solunar.js         solunar periods and conditions rating
+js/species.js         species profiles: seasonal depths, lures, techniques
+data/regulations.json zone-wide rules for all 20 FMZs, transcribed from the 2026 summary
+tests/                node:test unit tests
+```
+
+## Updating the regulations each year
+
+`data/regulations.json` holds the **zone-wide** seasons and limits for each FMZ, copied word for word from
+`https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-N`.
+When the new summary comes out (usually in December), update the text, bump `year`, and run `npm test` to confirm every season still parses.
+
+## Important limitations
+
+- **Waterbody exceptions, fish sanctuaries and in-season notices are not included yet.** Many lakes (Lake Simcoe and Lake Nipissing, for example) have their own rules. Always check the official FMZ page before you keep a fish. The app links to it.
+- Best spots is a heuristic built from MNR fish-habitat contours. It tells you where to start looking; it does not guarantee fish. Many inland lakes have no survey contours.
+- **Never use the depth data for navigation.**
+- Stocking data covers recreational stocking for roughly the last 10 years.
+
+## Data licences
+
+Ontario data: [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario).
+Weather: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Observations: [iNaturalist](https://www.inaturalist.org).
+Base maps: © OpenStreetMap contributors and © Esri. Charts: CHS NONNA (not for navigation) and © OpenSeaMap.
