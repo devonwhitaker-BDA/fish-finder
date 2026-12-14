@@ -29,6 +29,8 @@ small, .muted { color: var(--muted); }
 }
 .brand { font-weight: 700; font-size: 1.25rem; white-space: nowrap; padding-bottom: .35rem; }
 .brand small { color: var(--accent); font-weight: 600; }
+.lang-btn { margin-left: .6rem; font-family: inherit; font-size: .8rem; font-weight: 600; line-height: 1; color: var(--accent); background: transparent; border: 1px solid var(--accent); border-radius: 999px; padding: .35rem .7rem; min-height: 32px; cursor: pointer; vertical-align: middle; }
+.lang-btn:hover, .lang-btn:focus-visible { background: var(--accent); color: #0b1a24; outline: none; }
 .controls { display: flex; flex-wrap: wrap; gap: .6rem; flex: 1; align-items: flex-end; }
 .field { display: flex; flex-direction: column; gap: .2rem; font-size: .78rem; color: var(--muted); position: relative; }
 .field.small { width: 120px; }

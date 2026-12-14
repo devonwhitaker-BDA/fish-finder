@@ -4,6 +4,7 @@
 // distance when the rule gives the water's coordinates.
 
 import { seasonStatus, parseRanges } from './regs.js';
+import { t } from './i18n.js';
 
 const cache = new Map();
 
@@ -128,8 +129,8 @@ export function evaluate(entries, speciesKey, date = new Date()) {
       if (r.type === 'sanctuary') {
         const active = sanctuaryActive(r.dates, date);
         rr.status = active === true
-          ? { status: 'closed', label: 'No fishing today' }
-          : active === false ? { status: 'open', label: 'Sanctuary period not in effect today' } : { status: 'unknown', label: 'Check sanctuary dates' };
+          ? { status: 'closed', label: t('st.noFishingToday') }
+          : active === false ? { status: 'open', label: t('st.sanctOff') } : { status: 'unknown', label: t('st.sanctCheck') };
       }
       return rr;
     });

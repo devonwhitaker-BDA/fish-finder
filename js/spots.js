@@ -6,6 +6,9 @@
 //   - it has a sharp depth change (drop-off / breakline), for species that use structure,
 //   - and, for wind-loving species like walleye, it sits on the downwind (wind-blown) side.
 // It is a heuristic to tell you where to start looking, not a guarantee.
+import { t, locale } from './i18n.js';
+import { speciesName } from './species-i18n.js';
+const dec = (n) => n.toLocaleString(locale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
 const M_PER_DEG = 111320;
 
@@ -117,12 +120,12 @@ function reasons(s, profile, species, wind) {
   const r = [];
   const [a, b] = profile.depth;
   const range = s.min === s.max ? `${s.min} m` : `${s.min}–${s.max} m`;
-  const who = `${species.name.toLowerCase()} use this season`;
-  if (s.min >= a && s.max <= b) r.push(`Depth ${range} is inside the ${a}–${b} m range ${who}`);
-  else if (s.fit === 1) r.push(`Depth ${range} crosses the ${a}–${b} m range ${who} — fish the part in range`);
-  else r.push(`Depth ${range} is near the ${a}–${b} m target range`);
-  if (s.drop >= 3) r.push(`Sharp drop-off: ${s.drop.toFixed(1)} m change within about 120 m — a breakline fish follow`);
-  else if (s.drop >= 1) r.push(`Gradual slope (${s.drop.toFixed(1)} m change) — a transition edge`);
-  if (wind && s.windDot > 0.4 && species.windBonus >= 0.5) r.push(`On the wind-blown side (wind from ${Math.round(wind.from)}°) — baitfish and ${species.name.toLowerCase()} push in here`);
+  const fish = speciesName(species).toLowerCase();
+  if (s.min >= a && s.max <= b) r.push(t('why.inside', { range, a, b, fish }));
+  else if (s.fit === 1) r.push(t('why.crosses', { range, a, b, fish }));
+  else r.push(t('why.near', { range, a, b }));
+  if (s.drop >= 3) r.push(t('why.sharp', { d: dec(s.drop) }));
+  else if (s.drop >= 1) r.push(t('why.gradual', { d: dec(s.drop) }));
+  if (wind && s.windDot > 0.4 && species.windBonus >= 0.5) r.push(t('why.wind', { deg: Math.round(wind.from), fish }));
   return r;
 }

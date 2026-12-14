@@ -5,6 +5,7 @@ Pick the fish you want to catch, then use your GPS, search for a lake or tap the
 | Panel | What you get | Source (live) |
 |---|---|---|
 | 📍 **Location** | Lake name and **Fisheries Management Zone** (FMZ 1–20) | Ontario LIO open data |
+| 🇨🇦 **English and French** | Switch language with the button beside the title (also follows your browser, and `#lang=fr` in a link). Interface, fishing tips, weather and outlook are translated; regulation text is shown as published in the English summary, with links to the official French zone pages | — |
 | 📜 **Regulations** | Season status today (open, closed until a date, or catch-and-release only), Sport and Conservation licence limits, size and slot rules — plus **lake-specific rules**: waterbody exceptions, species exceptions, fish sanctuaries and bait restrictions (e.g. no live baitfish) for the lake you're on, with closures checked against today's date | 2026 Ontario Fishing Regulations Summary (bundled) |
 | 🏞️ **Lake info & stocking** | Area, max/mean depth, water clarity, cold/cool/warm type, whether MNR has recorded your fish in the lake, the lake's **stocking history**, and **nearby lakes stocked** with your fish | MNR Aquatic Resource Areas and MNR fish stocking data |
 | 🌤️ **Weather & feeding times** | Temperature, wind, barometric pressure and its trend, sunrise/sunset, moon phase, solunar major/minor periods and a 1–5★ fishing outlook | Open-Meteo, SunCalc |

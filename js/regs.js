@@ -1,6 +1,7 @@
 // Ontario regulations: load zone data and work out whether a season is open on a date.
 // Season text is transcribed verbatim from the Ontario Fishing Regulations Summary;
 // this module parses it ("third Saturday in May", "Friday before ...", "Labour Day").
+import { t as tr, locale, getLang, officialUrls } from './i18n.js';
 
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july',
   'august', 'september', 'october', 'november', 'december'];
@@ -71,7 +72,9 @@ export function parseRanges(text, year) {
   return ranges;
 }
 
-const fmt = (d) => d.toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric' });
+const fmt = (d) => d.toLocaleDateString(locale(), { month: 'short', day: 'numeric', year: 'numeric' });
+// Labelled season parts ("Regular season: …") come from the English summary.
+const partName = (p) => (getLang() === 'fr' ? ({ 'regular season': 'saison régulière', 'early season': 'début de saison', 'late season': 'fin de saison' }[p] || p) : p);
 const dayOnly = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
 
 /**
@@ -79,11 +82,11 @@ const dayOnly = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
  * Returns { status: 'open' | 'closed' | 'release' | 'unknown', label, detail }
  */
 export function seasonStatus(seasonText, date = new Date()) {
-  if (!seasonText) return { status: 'unknown', label: 'No zone-wide season listed', detail: '' };
+  if (!seasonText) return { status: 'unknown', label: tr('st.noSeason'), detail: '' };
   const t = seasonText.trim();
   const today = dayOnly(date);
-  if (/^open all year$/i.test(t)) return { status: 'open', label: 'Open all year', detail: '' };
-  if (/^closed all year$/i.test(t)) return { status: 'closed', label: 'Closed all year', detail: '' };
+  if (/^open all year$/i.test(t)) return { status: 'open', label: tr('st.openYear'), detail: '' };
+  if (/^closed all year$/i.test(t)) return { status: 'closed', label: tr('st.closedYear'), detail: '' };
 
   // Labelled parts e.g. "Early season catch and release: A; Regular season: B"
   if (t.includes(':')) {
@@ -95,20 +98,20 @@ export function seasonStatus(seasonText, date = new Date()) {
       const r = seasonStatus(p.text, date);
       if (r.status === 'open') {
         const release = /catch and release/i.test(p.label);
-        return { status: release ? 'release' : 'open', label: release ? 'Catch-and-release only today' : `Open (${p.label.toLowerCase()})`, detail: r.detail };
+        return { status: release ? 'release' : 'open', label: release ? tr('st.release') : tr('st.openPart', { part: partName(p.label.toLowerCase()) }), detail: r.detail };
       }
     }
     const next = parts.map((p) => nextOpening(p.text, date)).filter(Boolean).sort((a, b) => a - b)[0];
-    return { status: 'closed', label: next ? `Closed — opens ${fmt(next)}` : 'Closed', detail: '' };
+    return { status: 'closed', label: next ? tr('st.closedOpens', { date: fmt(next) }) : tr('st.closed'), detail: '' };
   }
 
   const ranges = parseRanges(t, today.getFullYear());
-  if (!ranges) return { status: 'unknown', label: 'Check season dates below', detail: '' };
+  if (!ranges) return { status: 'unknown', label: tr('st.check'), detail: '' };
   for (const r of ranges) {
-    if (today >= r.start && today <= r.end) return { status: 'open', label: `Open until ${fmt(r.end)}`, detail: '' };
+    if (today >= r.start && today <= r.end) return { status: 'open', label: tr('st.openUntil', { date: fmt(r.end) }), detail: '' };
   }
   const next = nextOpening(t, date);
-  return { status: 'closed', label: next ? `Closed — opens ${fmt(next)}` : 'Closed', detail: '' };
+  return { status: 'closed', label: next ? tr('st.closedOpens', { date: fmt(next) }) : tr('st.closed'), detail: '' };
 }
 
 function nextOpening(text, date) {
@@ -138,5 +141,5 @@ export function summarizeLimits(limits) {
 }
 
 export function zoneUrl(zone) {
-  return `https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-${zone}`;
+  return officialUrls().zone(zone);
 }

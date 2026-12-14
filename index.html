@@ -11,26 +11,27 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand"><span aria-hidden="true">🎣</span> Fish Finder <small>Ontario</small></div>
+    <div class="brand"><span aria-hidden="true">🎣</span> Fish Finder <small data-i18n="brand.region">Ontario</small>
+      <button type="button" id="langBtn" class="lang-btn" lang="fr" data-i18n="lang.switch" data-i18n-title="lang.switchTitle">Français</button></div>
     <div class="controls">
       <label class="field">
-        <span>Target fish</span>
+        <span data-i18n="ctl.fish">Target fish</span>
         <select id="species"></select>
       </label>
       <label class="field">
-        <span>Season</span>
+        <span data-i18n="ctl.season">Season</span>
         <select id="season"></select>
       </label>
       <label class="field small">
-        <span>Water °C <em>(optional)</em></span>
+        <span><span data-i18n="ctl.water">Water °C</span> <em data-i18n="ctl.optional">(optional)</em></span>
         <input id="waterTemp" type="number" step="0.5" min="0" max="35" placeholder="auto">
       </label>
       <form id="searchForm" class="field grow" role="search">
-        <span>Lake or place</span>
+        <span data-i18n="ctl.place">Lake or place</span>
         <div class="search-row">
-          <input id="search" type="search" placeholder="e.g. Lake Simcoe, Rice Lake, Kawartha…" autocomplete="off">
-          <button type="submit" class="btn">Search</button>
-          <button type="button" id="gpsBtn" class="btn primary" title="Use my GPS location">📍 My location</button>
+          <input id="search" type="search" data-i18n-ph="ctl.searchPh" placeholder="e.g. Lake Simcoe, Rice Lake, Kawartha…" autocomplete="off">
+          <button type="submit" class="btn" data-i18n="ctl.search">Search</button>
+          <button type="button" id="gpsBtn" class="btn primary" data-i18n-title="ctl.gpsTitle" data-i18n="ctl.gps" title="Use my GPS location">📍 My location</button>
         </div>
         <ul id="searchResults" class="search-results" hidden></ul>
       </form>
@@ -39,59 +40,59 @@
 
   <main class="layout">
     <section class="map-wrap">
-      <div id="map" aria-label="Fishing chart"></div>
+      <div id="map" aria-label="Fishing chart" data-i18n-aria="map.label"></div>
       <div class="map-actions">
-        <button id="spotsBtn" class="btn primary">🎯 Find best spots in view</button>
-        <span id="mapHint" class="hint">Tap the map, search a lake or use GPS to start.</span>
+        <button id="spotsBtn" class="btn primary" data-i18n="map.spotsBtn">🎯 Find best spots in view</button>
+        <span id="mapHint" class="hint" data-i18n="map.hintStart">Tap the map, search a lake or use GPS to start.</span>
       </div>
     </section>
 
     <aside class="panels" id="panels">
       <div id="welcome" class="card welcome">
-        <h2>How it works</h2>
+        <h2 data-i18n="welcome.title">How it works</h2>
         <ol>
-          <li>Choose the fish you want to catch.</li>
-          <li>Use <b>📍 My location</b>, search a lake, or tap the map.</li>
-          <li>Get the rules for that Fisheries Management Zone, the lake's stocking history and confirmed species, nearby catch reports, weather &amp; feeding times — then tap <b>🎯 Find best spots</b> to score the depth chart.</li>
+          <li data-i18n-html="welcome.1">Choose the fish you want to catch.</li>
+          <li data-i18n-html="welcome.2">Use <b>📍 My location</b>, search a lake, or tap the map.</li>
+          <li data-i18n-html="welcome.3">Get the rules for that Fisheries Management Zone, the lake's stocking history and confirmed species, nearby catch reports, weather &amp; feeding times — then tap <b>🎯 Find best spots</b> to score the depth chart.</li>
         </ol>
       </div>
 
       <section class="card" id="locCard" hidden>
-        <h2>📍 Location</h2>
+        <h2 data-i18n-html="card.loc">📍 Location</h2>
         <div id="locBody"></div>
       </section>
 
       <section class="card" id="regsCard" hidden>
-        <h2>📜 Regulations</h2>
+        <h2 data-i18n-html="card.regs">📜 Regulations</h2>
         <div id="regsBody"></div>
       </section>
 
       <section class="card" id="lakeCard" hidden>
-        <h2>🏞️ Lake info &amp; stocking</h2>
+        <h2 data-i18n-html="card.lake">🏞️ Lake info &amp; stocking</h2>
         <div id="lakeBody"></div>
       </section>
 
       <section class="card" id="wxCard" hidden>
-        <h2>🌤️ Weather &amp; feeding times</h2>
+        <h2 data-i18n-html="card.wx">🌤️ Weather &amp; feeding times</h2>
         <div id="wxBody"></div>
       </section>
 
       <section class="card" id="spotsCard" hidden>
-        <h2>🎯 Best spots</h2>
+        <h2 data-i18n-html="card.spots">🎯 Best spots</h2>
         <div id="spotsBody"></div>
       </section>
 
       <section class="card" id="tacticsCard" hidden>
-        <h2>🪝 Lures &amp; techniques</h2>
+        <h2 data-i18n-html="card.tactics">🪝 Lures &amp; techniques</h2>
         <div id="tacticsBody"></div>
       </section>
 
       <section class="card" id="reportsCard" hidden>
-        <h2>📸 Catch reports nearby</h2>
+        <h2 data-i18n-html="card.reports">📸 Catch reports nearby</h2>
         <div id="reportsBody"></div>
       </section>
 
-      <footer class="disclaimer">
+      <footer class="disclaimer" id="footer">
         Regulations (zone-wide rules, plus lake exceptions and sanctuaries matched by lake name) are transcribed from the
         <a href="https://www.ontario.ca/document/ontario-fishing-regulations-summary" target="_blank" rel="noopener">2026 Ontario Fishing Regulations Summary</a>.
         In-season changes are not tracked — always confirm on the official page and
