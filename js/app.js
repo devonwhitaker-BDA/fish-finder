@@ -218,6 +218,14 @@ function renderLocation() {
 const statusIcon = (st) => (st === 'open' ? '✅' : st === 'closed' ? '⛔' : st === 'release' ? '↩️' : 'ℹ️');
 const statusPill = (st) => `<span class="status ${st.status}">${statusIcon(st.status)} ${esc(st.label)}</span>`;
 
+// "Big Rideau Lake - …, The Bog and Long Island" is part of a lake; "Lake Nipissing - including the
+// waters of …" or "Balsam Lake - Bexley Township" is the whole lake.
+function isPartialArea(waterbody) {
+  const rest = String(waterbody).split(/ - | — /).slice(1).join(' - ');
+  if (!rest || /^including\b/i.test(rest.trim())) return false;
+  return /\b(vicinity|bay|bays|island|islands|creek|river|narrows|mouth|inlet|outlet|portion|part of|area|metres|north of|south of|east of|west of|between|upstream|downstream|arm|channel|point|shoal|dam|falls|rapids)\b/i.test(rest);
+}
+
 async function renderRegs() {
   const sp = state.species;
   const zone = state.zone;
@@ -240,13 +248,17 @@ async function renderRegs() {
   const zoneSt = r ? seasonStatus(r.season) : null;
   let headline = ev?.season || zoneSt;
   let source = ev?.season ? t('regs.lakeRule', { lake: lake.name }) : t('regs.zoneRule', { zone });
-  if (ev?.sanctuaryNow.length) {
+  // A closure for the whole lake sets the headline; one for a bay, island or creek is a warning.
+  const closedNow = ev?.sanctuaryNow || [];
+  const partial = closedNow.filter(isPartialArea);
+  if (closedNow.length > partial.length) {
     headline = { status: 'closed', label: t('regs.noFishing') };
-    source = t('regs.appliesPart');
+    source = t('regs.appliesWhole');
   }
 
   const parts = [];
   if (headline) parts.push(`<p>${statusPill(headline)}</p><p class="muted">${esc(source)} · ${t('regs.year', { year: regs.year })}</p>`);
+  if (partial.length) parts.push(`<div class="warn-box">${t('regs.partClosed')}<ul class="tight">${partial.map((w) => `<li>${esc(w)}</li>`).join('')}</ul></div>`);
   if (ev?.ambiguous) parts.push(`<div class="warn-box">${t('regs.ambiguous')}</div>`);
 
   if (r) {
