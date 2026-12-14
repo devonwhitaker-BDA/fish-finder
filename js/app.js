@@ -6,6 +6,7 @@ import {
 } from './services.js';
 import { findSpots } from './spots.js';
 import { qcDepthLayer, getQcContours, qcLakeAt } from './qc-depth.js';
+import { qcZoneAt, qcExceptionsAt, loadQcZone, evaluateQc, qcLinks, zoneLabel } from './qc-regs.js';
 import { loadZoneExceptions, matchEntries, evaluate, areaEntries } from './exceptions.js';
 import { solunar, phaseEmoji, rateConditions } from './solunar.js';
 import { t, initLang, setLang, getLang, locale, applyStatic, onLangChange, officialUrls, compassT, weatherT } from './i18n.js';
@@ -26,6 +27,8 @@ const state = {
   zone: null,
   lake: null,
   qcLake: null,
+  qcZone: null,
+  qcExc: [],
   weather: null,
   sol: null,
   loadId: 0,
@@ -175,13 +178,18 @@ async function setLocation(lat, lon, { zoom = true, accuracy = null } = {}) {
 
   const lakeP = getLake(lat, lon).catch(() => null);
   const qcP = qcLakeAt(lat, lon).catch(() => null);
+  const qcZoneP = qcZoneAt(lat, lon).catch(() => null);
+  const qcExcP = qcExceptionsAt(lat, lon).catch(() => []);
   const zoneP = getZone(lat, lon).catch(() => null);
   const wxP = getWeather(lat, lon).catch((e) => ({ error: e.message }));
 
-  const [lake, zone, qcLake] = await Promise.all([lakeP, zoneP, qcP]);
+  const [lake, zone, qcLake, qcZone, qcExc] = await Promise.all([lakeP, zoneP, qcP, qcZoneP, qcExcP]);
   if (id !== state.loadId) return;
   state.lake = lake;
   state.qcLake = lake ? null : qcLake;
+  // Ontario rules win where both answer (border waters are listed in Ontario's zones too).
+  state.qcZone = (zone ?? lake?.zone) ? null : qcZone;
+  state.qcExc = state.qcZone ? qcExc : [];
   state.zone = zone ?? lake?.zone ?? null;
   renderLocation();
   renderRegs();
@@ -216,7 +224,7 @@ function renderLocation() {
     <dl class="kv">
       <dt>${t('loc.coords')}</dt><dd>${lat.toFixed(5)}, ${lon.toFixed(5)}</dd>
       <dt>${t('loc.water')}</dt><dd>${lake ? `<b>${esc(lake.name)}</b>` : state.qcLake ? `<b>${esc(state.qcLake.name)}</b> <span class="muted">(Québec)</span>` : `<span class="muted">${t('loc.noLake')}</span>`}</dd>
-      <dt>${t('loc.zone')}</dt><dd>${state.zone ? `<b>${getLang() === 'fr' ? 'ZGP' : 'FMZ'} ${state.zone}</b>` : `<span class="muted">${t('loc.noZone')}</span>`}</dd>
+      <dt>${t('loc.zone')}</dt><dd>${state.zone ? `<b>${getLang() === 'fr' ? 'ZGP' : 'FMZ'} ${state.zone}</b>` : state.qcZone ? `<b>Zone ${esc(state.qcZone.name.replace(/^Zone\s*/, ''))}</b> <span class="muted">(Québec)</span>` : `<span class="muted">${t('loc.noZone')}</span>`}</dd>
     </dl>`);
 }
 
@@ -232,9 +240,89 @@ function isPartialArea(waterbody) {
   return /\b(vicinity|bay|bays|island|islands|creek|river|narrows|mouth|inlet|outlet|portion|part of|area|metres|north of|south of|east of|west of|between|upstream|downstream|arm|channel|point|shoal|dam|falls|rapids)\b/i.test(rest);
 }
 
+// The part of several section names they all share, cut at a closing bracket: "Lac X ( 45°08' N., 72°16' O. )".
+function sharedName(names) {
+  let p = names[0] || '';
+  for (const n of names) while (!n.startsWith(p)) p = p.slice(0, -1);
+  const cut = p.lastIndexOf(')');
+  return (cut > 0 ? p.slice(0, cut + 1) : p).trim() || names[0];
+}
+
+// Status pill for one Québec evaluation (zone, one waterbody, or one section of it).
+function qcHead(x) {
+  const fmtD = (d) => d.toLocaleDateString(locale(), { month: 'long', day: 'numeric' });
+  const active = x.active || [];
+  const release = active.length && !active.some((r) => r.closed) && active.every((r) => /^0\b/.test(r.row[1]));
+  if (x.status === 'mixed') return { status: 'check', label: t('qc.mixed') };
+  const label = x.status === 'open'
+    ? (release ? t('st.release') : (() => { const end = active.map((r) => r.to).sort((p, q) => p - q)[0]; return end ? t('st.openUntil', { date: fmtD(end) }) : t('st.openYear'); })())
+    : x.status === 'closed' ? (x.nextOpen ? t('st.closedOpens', { date: fmtD(x.nextOpen) }) : (x.rows.length && x.rows.every((r) => r.closed) ? t('st.closedYear') : t('st.closed')))
+    : t('st.check');
+  return { status: release ? 'release' : x.status === 'unknown' ? 'check' : x.status, label };
+}
+
+function qcRowsHtml(rows) {
+  const now = new Date();
+  return rows.map((r) => {
+    const [species, limit, length, gear, note] = r.row;
+    const cur = r.from && r.from <= now && now <= r.to;
+    return `<div class="exc${cur ? ' current' : ''}">
+      <p class="exc-where"><b>${esc(r.period)}</b>${cur ? ` <span class="status ${r.closed ? 'closed' : 'open'} mini">${t('qc.now')}</span>` : ''}</p>
+      <dl class="kv">
+        <dt>${t('qc.species')}</dt><dd>${esc(species)}</dd>
+        <dt>${t('qc.limit')}</dt><dd>${esc(limit || '—')}</dd>
+        ${length ? `<dt>${t('qc.length')}</dt><dd>${esc(length)}</dd>` : ''}
+        ${gear ? `<dt>${t('qc.gear')}</dt><dd>${esc(gear)}</dd>` : ''}
+        ${note ? `<dt>${t('qc.note')}</dt><dd>${esc(note)}</dd>` : ''}
+      </dl></div>`;
+  }).join('');
+}
+
+async function renderQcRegs() {
+  const sp = state.species; const qz = state.qcZone; const lang = getLang();
+  const data = await loadQcZone(qz.id);
+  if (qz !== state.qcZone || sp !== state.species) return;
+  if (!data) {
+    show('regs', `<p>${t('qc.noData', { zone: esc(qz.name) })}</p><div class="links"><a href="${t('regs.qcUrl')}" target="_blank" rel="noopener">${t('regs.qcLink')}</a></div>`);
+    return;
+  }
+  const ev = evaluateQc(data, state.qcExc.map((e) => e.id), sp.regKey || sp.id, lang);
+  const links = qcLinks(data, lang);
+  const zname = zoneLabel(data, lang);
+  const fish = esc(speciesName(sp).toLowerCase());
+  const parts = [];
+  if (ev.split) {
+    // A waterbody split into sections with different rules: show each one.
+    parts.push(`<p>${statusPill(qcHead(ev))}</p><p class="muted">${t('qc.mixedHelp', { n: ev.sections.length })} · ${t('qc.season')}</p>`);
+    if (ev.status !== 'mixed') parts.push(`<p class="muted">${t('qc.splitSame')}</p>`);
+    for (const x of ev.sections) {
+      const h = qcHead(x);
+      parts.push(`<details class="area-rules"><summary><span class="status ${h.status} mini">${esc(h.label)}</span> ${esc(x.exception.name[lang])}</summary>
+        ${x.sameAsZone ? `<p class="muted">${t('qc.sameAsZone', { fish, zone: zname })}</p>` : ''}${qcRowsHtml(x.rows)}</details>`);
+    }
+  } else {
+    const exName = ev.exception?.name[lang];
+    parts.push(`<p>${statusPill(qcHead(ev))}</p><p class="muted">${esc(exName && !ev.sameAsZone ? t('qc.lakeRule') : t('qc.zoneRule', { zone: zname }))} · ${t('qc.season')}</p>`);
+    if (exName) parts.push(`<p class="exc-where"><span class="chip">${t('sec.waterbody')}</span> ${esc(ev.allSections ? sharedName(ev.sections.map((x) => x.exception.name[lang])) : exName)}</p>`);
+    if (ev.allSections) parts.push(`<p class="muted">${t('qc.allSections', { n: ev.sections.length })}</p>`);
+    if (ev.sameAsZone) parts.push(`<p class="muted">${t('qc.sameAsZone', { fish, zone: zname })}</p>`);
+    if (ev.rows.length && ev.rows[0].other) parts.push(`<p class="muted">${t('qc.otherSpecies', { fish })}</p>`);
+    if (ev.rows.length) parts.push(`<h3>${t('qc.periods')}</h3>` + qcRowsHtml(ev.rows));
+    else parts.push(`<p>${t('qc.noEntry', { fish: esc(speciesName(sp)), zone: zname })}</p>`);
+  }
+  const used = new Set(ev.sections.map((x) => x.exception));
+  const otherExc = ev.exceptions.filter((e) => !used.has(e));
+  if (otherExc.length && ev.sections.length) parts.push(`<div class="warn-box">${t('qc.moreExc')}<ul class="tight">${otherExc.map((e) => `<li>${esc(e.name[lang])}</li>`).join('')}</ul></div>`);
+  if (!ev.exceptions.length) parts.push(`<p class="muted">${t('qc.noExc', { n: data.exceptions.length, zone: zname })}</p>`);
+  parts.push(`<p class="muted">${t('qc.territories')}</p>`);
+  parts.push(`<div class="links"><a href="${links.rules}" target="_blank" rel="noopener">${t('qc.linkRules', { zone: zname })}</a><a href="${links.zone}" target="_blank" rel="noopener">${t('qc.linkZone', { zone: zname })}</a></div>`);
+  show('regs', parts.join(''));
+}
+
 async function renderRegs() {
   const sp = state.species;
   const zone = state.zone;
+  if (!zone && state.qcZone) return renderQcRegs();
   if (!zone) {
     show('regs', `<p>${t(state.qcLake ? 'regs.quebec' : 'regs.outside')}</p><div class="links"><a href="${t('regs.qcUrl')}" target="_blank" rel="noopener">${t('regs.qcLink')}</a></div>`);
     return;
@@ -619,7 +707,7 @@ function renderStatic() {
   applyStatic();
   $('footer').innerHTML = t('footer', officialUrls());
   $('langBtn').lang = getLang() === 'fr' ? 'en' : 'fr';
-  document.title = getLang() === 'fr' ? 'Fish Finder Ontario — pêche' : 'Fish Finder Ontario';
+  document.title = getLang() === 'fr' ? 'Fish Finder Ontario · Québec — pêche' : 'Fish Finder Ontario · Québec';
   document.querySelector('meta[name="description"]').content = t('meta.description');
 }
 $('langBtn').addEventListener('click', () => setLang(getLang() === 'fr' ? 'en' : 'fr'));

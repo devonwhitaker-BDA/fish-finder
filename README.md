@@ -15,7 +15,9 @@ Pick the fish you want to catch, then use your GPS, search for a lake or tap the
 
 The map layers include street, satellite and topo base maps, MNR lake depth contours, FMZ boundaries, Great Lakes depth (CHS NONNA), Québec lake depths and OpenSeaMap navigation marks.
 
-**Québec lakes:** depth lines for 2,210 surveyed Québec lakes come from the Géobase des bathymétries de lac du Québec (MELCCFP, CC-BY 4.0). They are pre-cut into small tiles in `data/qc-depth/` by `tools/build-qc.mjs` (see the comment at its top to rebuild), and best spots are scored on them. Fishing rules, stocking and species records still cover Ontario only; on a Québec lake the app links to Québec's own rules.
+**Québec lakes:** depth lines for 2,210 surveyed Québec lakes come from the Géobase des bathymétries de lac du Québec (MELCCFP, CC-BY 4.0). They are pre-cut into small tiles in `data/qc-depth/` by `tools/build-qc.mjs` (see the comment at its top to rebuild), and best spots are scored on them.
+
+**Québec fishing rules:** all 29 Québec zones (34 with sub-zones) and 1,813 waterbody exceptions, in English and French, copied from Québec's official *Pêche sportive au Québec — Périodes, limites et exceptions* into `data/qc-regs/` by `tools/scrape-qc-regs.mjs` and `tools/merge-qc-regs.mjs`. The zone and any waterbody exception at a tapped point come live from Québec's own map services. The app shows today's status, every period with its catch limit, length limit and gear, and lists each section when a lake or river is split into sections with different rules. Rules for wildlife reserves, ZECs, parks and outfitters can differ and are given on site. Stocking and species records still cover Ontario only.
 
 **Rivers:** no Ontario, Québec or federal open data has depth surveys for rivers such as the Ottawa, Rideau or Trent-Severn, so the app says so and gives river tactics instead.
 
