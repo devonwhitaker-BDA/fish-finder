@@ -13,7 +13,11 @@ Pick the fish you want to catch, then use your GPS, search for a lake or tap the
 | 🪝 **Lures & techniques** | Target depth, where to look, lures and bait, techniques, plus adjustments for today's conditions and water clarity | Built-in species guide |
 | 📸 **Catch reports** | Recent photo records of your fish nearby (many are anglers' catches), plus links to web, video and Reddit reports | iNaturalist |
 
-The map layers include street, satellite and topo base maps, MNR lake depth contours, FMZ boundaries, Great Lakes depth (CHS NONNA) and OpenSeaMap navigation marks.
+The map layers include street, satellite and topo base maps, MNR lake depth contours, FMZ boundaries, Great Lakes depth (CHS NONNA), Québec lake depths and OpenSeaMap navigation marks.
+
+**Québec lakes:** depth lines for 2,210 surveyed Québec lakes come from the Géobase des bathymétries de lac du Québec (MELCCFP, CC-BY 4.0). They are pre-cut into small tiles in `data/qc-depth/` by `tools/build-qc.mjs` (see the comment at its top to rebuild), and best spots are scored on them. Fishing rules, stocking and species records still cover Ontario only; on a Québec lake the app links to Québec's own rules.
+
+**Rivers:** no Ontario, Québec or federal open data has depth surveys for rivers such as the Ottawa, Rideau or Trent-Severn, so the app says so and gives river tactics instead.
 
 ## Run it
 
@@ -69,4 +73,4 @@ When the new summary comes out (usually in December), update the text, bump `yea
 
 Ontario data: [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario).
 Weather: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Observations: [iNaturalist](https://www.inaturalist.org).
-Base maps: © OpenStreetMap contributors and © Esri. Charts: CHS NONNA (not for navigation) and © OpenSeaMap.
+Base maps: © OpenStreetMap contributors and © Esri. Charts: CHS NONNA (not for navigation) and © OpenSeaMap. Québec lake depths: © MELCCFP, Géobase des bathymétries de lac du Québec, CC-BY 4.0.

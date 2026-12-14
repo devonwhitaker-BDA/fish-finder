@@ -5,6 +5,7 @@ import {
   getWeather, searchPlace,
 } from './services.js';
 import { findSpots } from './spots.js';
+import { qcDepthLayer, getQcContours, qcLakeAt } from './qc-depth.js';
 import { loadZoneExceptions, matchEntries, evaluate, areaEntries } from './exceptions.js';
 import { solunar, phaseEmoji, rateConditions } from './solunar.js';
 import { t, initLang, setLang, getLang, locale, applyStatic, onLangChange, officialUrls, compassT, weatherT } from './i18n.js';
@@ -24,6 +25,7 @@ const state = {
   loc: null,
   zone: null,
   lake: null,
+  qcLake: null,
   weather: null,
   sol: null,
   loadId: 0,
@@ -49,12 +51,14 @@ const overlays = {
   fmz: L.esri.dynamicMapLayer({ url: `${LIO}/LIO_Open07/MapServer`, layers: [14], opacity: 0.8, attribution: 'FMZ © Ontario MNR' }),
   nonna: L.tileLayer.wms('https://nonna-geoserver.data.chs-shc.ca/geoserver/wms', { layers: 'nonna:NONNA 100', format: 'image/png', transparent: true, opacity: 0.7, attribution: 'CHS NONNA — not for navigation' }),
   seamarks: L.tileLayer('https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenSeaMap' }),
+  qcDepth: qcDepthLayer(L),
 };
 const spotsLayer = L.layerGroup().addTo(map);
 const stockLayer = L.layerGroup().addTo(map);
 const reportsLayer = L.layerGroup().addTo(map);
 overlays.contours.addTo(map);
 overlays.fmz.addTo(map);
+overlays.qcDepth.addTo(map);
 let layerCtl = null;
 function buildLayerControl() {
   if (layerCtl) layerCtl.remove();
@@ -170,12 +174,14 @@ async function setLocation(lat, lon, { zoom = true, accuracy = null } = {}) {
   renderTactics();
 
   const lakeP = getLake(lat, lon).catch(() => null);
+  const qcP = qcLakeAt(lat, lon).catch(() => null);
   const zoneP = getZone(lat, lon).catch(() => null);
   const wxP = getWeather(lat, lon).catch((e) => ({ error: e.message }));
 
-  const [lake, zone] = await Promise.all([lakeP, zoneP]);
+  const [lake, zone, qcLake] = await Promise.all([lakeP, zoneP, qcP]);
   if (id !== state.loadId) return;
   state.lake = lake;
+  state.qcLake = lake ? null : qcLake;
   state.zone = zone ?? lake?.zone ?? null;
   renderLocation();
   renderRegs();
@@ -190,7 +196,7 @@ async function setLocation(lat, lon, { zoom = true, accuracy = null } = {}) {
   renderWeather(wx.error);
   renderTactics();
 
-  if (lake && map.getZoom() >= 12) runSpots({ quiet: true });
+  if ((lake || state.qcLake) && map.getZoom() >= 12) runSpots({ quiet: true });
 }
 
 function refreshSpeciesViews() {
@@ -209,7 +215,7 @@ function renderLocation() {
   show('loc', `
     <dl class="kv">
       <dt>${t('loc.coords')}</dt><dd>${lat.toFixed(5)}, ${lon.toFixed(5)}</dd>
-      <dt>${t('loc.water')}</dt><dd>${lake ? `<b>${esc(lake.name)}</b>` : `<span class="muted">${t('loc.noLake')}</span>`}</dd>
+      <dt>${t('loc.water')}</dt><dd>${lake ? `<b>${esc(lake.name)}</b>` : state.qcLake ? `<b>${esc(state.qcLake.name)}</b> <span class="muted">(Québec)</span>` : `<span class="muted">${t('loc.noLake')}</span>`}</dd>
       <dt>${t('loc.zone')}</dt><dd>${state.zone ? `<b>${getLang() === 'fr' ? 'ZGP' : 'FMZ'} ${state.zone}</b>` : `<span class="muted">${t('loc.noZone')}</span>`}</dd>
     </dl>`);
 }
@@ -230,7 +236,7 @@ async function renderRegs() {
   const sp = state.species;
   const zone = state.zone;
   if (!zone) {
-    show('regs', `<p>${t('regs.outside')}</p>`);
+    show('regs', `<p>${t(state.qcLake ? 'regs.quebec' : 'regs.outside')}</p><div class="links"><a href="${t('regs.qcUrl')}" target="_blank" rel="noopener">${t('regs.qcLink')}</a></div>`);
     return;
   }
   let regs; let exc;
@@ -307,6 +313,17 @@ async function renderRegs() {
 function renderLake() {
   const lake = state.lake;
   const sp = state.species;
+  if (!lake && state.qcLake) {
+    const q = state.qcLake;
+    show('lake', `
+      <p><b>${esc(q.name)}</b> <span class="muted">· Québec</span></p>
+      <dl class="kv">
+        <dt>${t('lake.qcDeepest')}</dt><dd>${num(q.maxDepth, 1)} m</dd>
+        <dt>${t('lake.qcSurvey')}</dt><dd>${esc(q.producer || '—')}${q.year ? ` · ${q.year}` : ''}</dd>
+      </dl>
+      <p class="muted">${t('lake.qcNote')}</p><div id="nearbyStock"></div>`);
+    return;
+  }
   if (!lake) {
     show('lake', `<p>${t('lake.none')}</p><div id="nearbyStock"></div>`);
     return;
@@ -499,7 +516,8 @@ async function runSpots({ quiet = false } = {}) {
       const cx = (view[0] + view[2]) / 2; const cy = (view[1] + view[3]) / 2;
       const hw = ((view[2] - view[0]) / 2) * factor; const hh = ((view[3] - view[1]) / 2) * factor;
       const bbox = [cx - hw, cy - hh, cx + hw, cy + hh];
-      contours = await getContours(bbox);
+      const [on, qc] = await Promise.all([getContours(bbox).catch(() => ({ features: [] })), getQcContours(bbox).catch(() => ({ features: [] }))]);
+      contours = { type: 'FeatureCollection', features: [...(on.features || []), ...qc.features] };
       ({ spots, cells } = findSpots(contours, profile, sp, wind, { bbox }));
       if (spots.length && spots[0].fit === 1) { widened = factor > 1; break; }
     }
@@ -507,7 +525,7 @@ async function runSpots({ quiet = false } = {}) {
     if (widened) map.fitBounds(L.latLngBounds(spots.map((s) => [s.lat, s.lon])).pad(0.2));
     if (!spots.length) {
       show('spots', `<p>${esc(t('spots.none', { match: contours.features?.length ? t('spots.noneMatch', { a: profile.depth[0], b: profile.depth[1] }) : '' }))}</p>
-        <p class="muted">${esc(t('spots.noneHelp', { a: profile.depth[0], b: profile.depth[1] }))}</p>`);
+        <p class="muted">${esc(t(/river|stream|creek|rivi/i.test(state.lake?.type || state.lake?.name || '') ? 'spots.river' : 'spots.noneHelp', { a: profile.depth[0], b: profile.depth[1] }))}</p>`);
       return;
     }
     for (const s of spots) {
