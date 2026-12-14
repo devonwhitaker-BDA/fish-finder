@@ -2400,6 +2400,533 @@
           "dates": "May 15 to July 31"
         }
       ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Big Webb Lake (46°49'07″N, 79°16'15″W)",
+      "names": [
+        "Big Webb Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Camp Lake (46°45'20″N, 79°17'16″W)",
+      "names": [
+        "Camp Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Cut Lake — refer to waterbody exceptions",
+      "names": [
+        "Cut Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Emerald Lake (46°47'40\"N, 79°18'05\"W)",
+      "names": [
+        "Emerald Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Green Lake — refer to waterbody exceptions",
+      "names": [
+        "Green Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Jimmie Lake (46°44'43″N, 79°21'04″W)",
+      "names": [
+        "Jimmie Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Klock Lake (47°28'05″N, 80°07'55″W)",
+      "names": [
+        "Klock Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Liberty Lake (47°10'56″N, 80°03'37″W)",
+      "names": [
+        "Liberty Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Little Clear Lake (46°08'07″N, 79°01'44″W)",
+      "names": [
+        "Little Clear Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Little Webb Lake (46°49'49″N, 79°16'26″W)",
+      "names": [
+        "Little Webb Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "McConnell Lake — refer to waterbody exceptions",
+      "names": [
+        "McConnell Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Modder Lake (46°45'30″N, 79°22'52″W)",
+      "names": [
+        "Modder Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Mug Lake (46°44'33″N, 79°22'30″W)",
+      "names": [
+        "Mug Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Norway Lake (46°45'08″N, 79°15'08″W)",
+      "names": [
+        "Norway Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Orient Lake (46°45'29″N, 79°18'30″W)",
+      "names": [
+        "Orient Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Otter Lake (46°49'01″N, 79°18'07″W)",
+      "names": [
+        "Otter Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Pascal Lake (46°09'27″N, 79°02'12″W)",
+      "names": [
+        "Pascal Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Pine Lake (46°44'47″N, 79°16'39″W)",
+      "names": [
+        "Pine Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Planet Lake (47°28'16″N, 80°08'55″W)",
+      "names": [
+        "Planet Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Pole Lake (46°43'45″N, 79°21'50″W)",
+      "names": [
+        "Pole Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Quarry Lake (46°43'43″N, 79°21'12″W)",
+      "names": [
+        "Quarry Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Rainbow Lake (47°25'27″N, 80°10'54″W)",
+      "names": [
+        "Rainbow Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Round Lake (46°46’34”N., 79°18’56”W.)",
+      "names": [
+        "Round Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Shanty Lake — refer to waterbody exceptions",
+      "names": [
+        "Shanty Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Slade Lake (47°24'07″N, 80°10'09″W)",
+      "names": [
+        "Slade Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Spring Lake (46°45'36″N, 79°16'37″W)",
+      "names": [
+        "Spring Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Surecatch Lake — refer to waterbody exceptions",
+      "names": [
+        "Surecatch Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Troutbait Lake (46°48'04″N, 79°17'14″W)",
+      "names": [
+        "Troutbait Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Turtle Lake (46°09'15″N, 79°01'52″W)",
+      "names": [
+        "Turtle Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Wolf Lake (46°46'49″N, 79°52'39″W) — Sisk Township",
+      "names": [
+        "Wolf Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Lake Temagami (46°59'36\"N, 80°04'15\"W) — refer to waterbody exceptions",
+      "names": [
+        "Lake Temagami"
+      ],
+      "rules": [
+        {
+          "text": "Only live or dead baitfish less than 13 centimetres in length may be used as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
     }
   ],
   "errors": []

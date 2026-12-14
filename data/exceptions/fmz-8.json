@@ -4916,12 +4916,128 @@
           "dates": "day after Labour Day to December 31"
         }
       ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Big Club Lake (48°27’45″N, 80°48’39″W) — Bond and Macklem Townships",
+      "names": [
+        "Big Club Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Esker Lake Provincial Park — all lakes in or partially in the park",
+      "names": [],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Labyrinth Lake — refer to waterbody exceptions",
+      "names": [
+        "Labyrinth Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Lake 57 (48°17’46″N, 80°40'29″W) — Timmins Township",
+      "names": [
+        "Lake 57"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Nayowin Lake (47°47’27″N, 81°22’39″W) — Burrows Township",
+      "names": [
+        "Nayowin Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Pack Can Lake (48°27’54”N, 79°59’29”W) — Garrison Township",
+      "names": [
+        "Pack Can Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Pallet Lake (48°16’05”N, 80°39’05”W) — Nordica Township",
+      "names": [
+        "Pallet Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
     }
   ],
   "errors": [
     "The \"New\" badge that the page shows in front of some waterbody names was removed (e.g. \"New Arrow River\" -> \"Arrow River\"). It is a marker for rules that are new in 2026, not part of the name. (In zone 8: \"New Emerald Lake\", \"New Verte Lake\" in the brook trout list, \"New Mollie River\" in fish sanctuaries; \"Mollie\" sits in alphabetical order under M, which confirms \"New\" is the badge.)",
     "Brook trout and Lake Trout \"Additional fishing opportunities\" lists in zone 8 show only \"Season: open all year\" (no Limits line on the page), so those entries have only a season rule.",
-    "Names: \"Blanche River and its tributaries - including the Moose, Wright, Pontleroy and St. Jean Baptiste creeks, and the Englehart, Larder and Misema rivers, and the Wabi River\" was expanded to individual names (\"Moose Creek\", \"Englehart River\", ...). \"Duckbreast and Groves Lakes\" -> \"Duckbreast Lake\", \"Groves Lake\", plus \"Spruce Lake\" (named in the description).",
-    "Not transcribed: \"Bait restrictions\" section (live fish may not be used as bait). Waters there that are NOT elsewhere in this file: Big Club Lake (48°27’45″ N , 80°48’39″ W ) - Bond and Macklem Townships; Esker Lake Provincial Park - all lakes in or partially in the park; Lake 57 (48°17'46″ N , 80°40'29″ W ) - Timmins Township; Nayowin Lake (47°47’27″ N , 81°22’39″ W ) - Burrows Township; Pack Can Lake (48°27’54” N , 79°59’29” W ) - Garrison Township; Pallet Lake (48°16’05” N , 80°39’05” W ) - Nordica Township."
+    "Names: \"Blanche River and its tributaries - including the Moose, Wright, Pontleroy and St. Jean Baptiste creeks, and the Englehart, Larder and Misema rivers, and the Wabi River\" was expanded to individual names (\"Moose Creek\", \"Englehart River\", ...). \"Duckbreast and Groves Lakes\" -> \"Duckbreast Lake\", \"Groves Lake\", plus \"Spruce Lake\" (named in the description)."
   ]
 }

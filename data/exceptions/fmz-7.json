@@ -5917,6 +5917,98 @@
           "dates": "April 15 to June 15"
         }
       ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Borealis Lake (49°00′43″N, 86°44′08″W)",
+      "names": [
+        "Borealis Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Clearwater Lake (48°40′37″N, 85°40′49″W) — Laberge Township",
+      "names": [
+        "Clearwater Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Greenwater Lake (49°38′29″N, 85°56′35″W)",
+      "names": [
+        "Greenwater Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Pukaskwa National Park and the surrounding waters south of a line running west from the south boundary of Knowles Township and east of the Thunder Bay-Algoma District Boundary, and including the waters of Pokei Creek, Gibson Lake (48°20′41″N, 85°19′53″W), Jarvey Lake (48°18′45″N, 85°19′47″W), Coronation Creek and Lake (48°15′57″N, 85°18′51″W), Warbedeelius Lake (48°10′03″N, 85°19′53″W.), Soulier Lake (48°22′01″N, 85°19′29″W) and all waters tributary to the Pukaskwa River in the Algoma District",
+      "names": [
+        "Pukaskwa River",
+        "Pokei Creek",
+        "Gibson Lake",
+        "Jarvey Lake",
+        "Coronation Creek",
+        "Coronation Lake",
+        "Warbedeelius Lake",
+        "Soulier Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Three Finger Lake — refer to waterbody exceptions",
+      "names": [
+        "Three Finger Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
     }
   ],
   "errors": [
@@ -5925,7 +6017,6 @@
     "Onaman Lake rule \"Closed to all species from March 1 to May 31\" is typed \"sanctuary\" (dates = the closed period) because it is a closure of all species, even though the page does not call it a fish sanctuary.",
     "Source typo kept: species list \"Tricorn Lake (49°30′43″ N , 86°31′35″ W\" has no closing parenthesis on the page.",
     "Lake Superior tributary sub-bullets (\"All tributaries to Lake Superior in Zone 7 described as follows:\") became one entry each, with the parent bullet text put in front of each one. Sub-bullets that cover only unnamed tributaries between landmarks have no names (Nipigon River to Camp 81 Road; Camp 81 Road to Whitesand River); \"All waters in the Townships of Broughton...\" and \"All waters located within the portion of Zone 7 north of Highway 11 and east of Highway 584\" also have no names.",
-    "Names were expanded where the page lists lakes by shared suffix, e.g. \"Bogle, Burnfield, Cotton, Knife, Obatanga and Patron Lakes\" -> \"Bogle Lake\", ...; \"Maguire, Kapimchigama, ... Reynolds Lakes\" -> \"Maguire Lake\", ...; \"Dayohessarah and Little Dayohessarah Lakes\"; \"Kwinkwaga Lake and River\"; \"Nagagamisis Lake and River\". For waterbody exceptions whose sanctuary rule lists areas (\"in the following areas:\"), the named waters of those areas were added to names (e.g. Dog Lake: Dog River, McKee Creek, Lochalsh River).",
-    "Not transcribed: \"Bait restrictions\" section (live fish may not be used as bait). Waters there that are NOT elsewhere in this file: Borealis Lake (49°00′43″ N , 86°44′08″ W ); Clearwater Lake (48°40′37″ N , 85°40′49″ W ) - Laberge Township; Greenwater Lake (49°38′29″ N , 85°56′35″ W ); Pukaskwa National Park and surrounding waters (incl. Pokei Creek, Gibson Lake, Jarvey Lake, Coronation Creek and Lake, Warbedeelius Lake, Soulier Lake and waters tributary to the Pukaskwa River in the Algoma District)."
+    "Names were expanded where the page lists lakes by shared suffix, e.g. \"Bogle, Burnfield, Cotton, Knife, Obatanga and Patron Lakes\" -> \"Bogle Lake\", ...; \"Maguire, Kapimchigama, ... Reynolds Lakes\" -> \"Maguire Lake\", ...; \"Dayohessarah and Little Dayohessarah Lakes\"; \"Kwinkwaga Lake and River\"; \"Nagagamisis Lake and River\". For waterbody exceptions whose sanctuary rule lists areas (\"in the following areas:\"), the named waters of those areas were added to names (e.g. Dog Lake: Dog River, McKee Creek, Lochalsh River)."
   ]
 }

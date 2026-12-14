@@ -5497,6 +5497,172 @@
           "dates": "September 25 to October 31"
         }
       ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Carol Lake (47°18'01″N, 81°22'45″W)",
+      "names": [
+        "Carol Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Dwyer Lake (46°39'03″N, 80°24'05″W)",
+      "names": [
+        "Dwyer Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Geographic Townships of Schembri and Scriven in the Territorial District of Sudbury and Way-White, Wlasy, Bracci and Tupper in the Territorial District of Algoma — refer to Waterbody Exceptions",
+      "names": [],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Lake 2 (47°02'48″N, 83°47'27″W) — Nahwegezhic Township",
+      "names": [
+        "Lake 2"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Lake 21 (47°37'22″N, 80°57'10″W) — Tyrrell Township",
+      "names": [
+        "Lake 21"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Lake 24 (47°03'59″N, 83°47'30″W) — Gaudry Township",
+      "names": [
+        "Lake 24"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Lake Superior Provincial Park and the surrounding Townships of Redsky and Restoule (except Anjigami Lake), Roy, Stoney, Sugananaqueb, Barnes, Beaudin, Bullock, Cannard, Greenwood, Grootenboer, Labonte, and Larson, Home and Peever north of the Montreal River",
+      "names": [],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Poem Lake (47°03'13″N, 83°47'42″W)",
+      "names": [
+        "Poem Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Saddle Lake (46°57'10″N, 83°47'17″W)",
+      "names": [
+        "Saddle Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Sill Lake (46°46'24″N, 84°14'59\"W)",
+      "names": [
+        "Sill Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
     }
   ],
   "errors": [
@@ -5505,7 +5671,6 @@
     "Greenhorn Lake: on the page the two Aurora trout rules are printed as sub-bullets under the fish sanctuary bullet; they were transcribed as separate rules.",
     "Biscotasi Lake rule \"Closed to angling for all species from April 1 to June 15 in the following areas: ...\" is typed \"sanctuary\" (dates = the closed period).",
     "Source wording kept verbatim: French River \"Northern pike - open January 1 to 3 Sunday in March and ...\" (\"3 Sunday\", probably \"third Sunday\"); \"Wanapitae River\" in the muskellunge list vs \"Wanapitei River\" in fish sanctuaries.",
-    "Brook trout: on the page, \"From the boundary between Zone 7 and Zone 10 to the north shore of the Montreal River, all tributaries ...\" is a separate top-level bullet after the 5 sub-bullets of \"All tributaries to Lake Superior in Zone 10 described as follows:\"; it was kept as its own entry with the same rules. It and the township-wide/highway-wide entries (\"All of the waters within the boundaries ... Townships of Schembri ...\", \"Geographic Townships of Schembri ...\", bass \"All waters north of Highway 17 ...\") have no names.",
-    "Not transcribed: \"Bait restrictions\" section (live fish may not be used as bait). Waters there that are NOT elsewhere in this file: Dwyer Lake (46°39'03″ N , 80°24'05″ W ); Lake 2 (47°02'48″ N , 83°47'27″ W ) - Nahwegezhic Township; Lake 24 (47°03'59″ N , 83°47'30″ W ) - Gaudry Township; Lake Superior Provincial Park and the surrounding Townships of Redsky and Restoule (except Anjigami Lake), Roy, Stoney, Sugananaqueb, Barnes, Beaudin, Bullock, Cannard, Greenwood, Grootenboer, Labonte, and Larson, Home and Peever north of the Montreal River; Poem Lake (47°03'13″ N , 83°47'42″ W ); Saddle Lake (46°57'10″ N , 83°47'17″ W ); Sill Lake (46°46'24″ N , 84°14'59\" W )."
+    "Brook trout: on the page, \"From the boundary between Zone 7 and Zone 10 to the north shore of the Montreal River, all tributaries ...\" is a separate top-level bullet after the 5 sub-bullets of \"All tributaries to Lake Superior in Zone 10 described as follows:\"; it was kept as its own entry with the same rules. It and the township-wide/highway-wide entries (\"All of the waters within the boundaries ... Townships of Schembri ...\", \"Geographic Townships of Schembri ...\", bass \"All waters north of Highway 17 ...\") have no names."
   ]
 }

@@ -215,7 +215,9 @@ async function renderRegs() {
   const z = regs.zones[String(zone)];
   const r = z?.species?.[sp.regKey];
   const lake = state.lake;
-  const ev = lake ? evaluate(matchEntries(exc, lake.names || [lake.name]), sp.regKey) : null;
+  // Distance check only when we know the lake's size (a real lake record), so rivers still match by name.
+  const where = lake?.areaHa && state.loc ? { ...state.loc, areaHa: lake.areaHa } : null;
+  const ev = lake ? evaluate(matchEntries(exc, lake.names || [lake.name], where), sp.regKey) : null;
   const link = `<div class="links"><a href="${zoneUrl(zone)}" target="_blank" rel="noopener">Full FMZ ${zone} rules ↗</a><a href="https://www.lioapplications.lrc.gov.on.ca/fishonline/Index.html?viewer=FishONLine.FishONLine&locale=en-US" target="_blank" rel="noopener">Fish ON-Line ↗</a></div>`;
 
   // Headline status: a lake rule beats the zone-wide rule; an active sanctuary beats both.

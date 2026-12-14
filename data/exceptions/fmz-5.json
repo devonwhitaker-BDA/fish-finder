@@ -1761,13 +1761,64 @@
     },
     {
       "section": "bait",
-      "waterbody": "High Lake (49°42′00\" N, 95°08′00\" W) - Territorial District of Kenora",
+      "waterbody": "High Lake (49°42′00\"N, 95°08′00\"W) — Territorial District of Kenora",
       "names": [
         "High Lake"
       ],
       "rules": [
         {
           "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Shoal Lake — refer to waterbody exceptions",
+      "names": [
+        "Shoal Lake"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Dryberry Lake — refer to waterbody exceptions",
+      "names": [
+        "Dryberry Lake"
+      ],
+      "rules": [
+        {
+          "text": "Fish or fish parts may not be used as bait",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Lake of the Woods — refer to waterbody exceptions",
+      "names": [
+        "Lake of the Woods"
+      ],
+      "rules": [
+        {
+          "text": "Fish or fish parts may not be used as bait",
           "species": [
             "all"
           ],

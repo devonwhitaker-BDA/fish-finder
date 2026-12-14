@@ -3893,6 +3893,91 @@
           "dates": "April 1 to May 31"
         }
       ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Arrow River",
+      "names": [
+        "Arrow River"
+      ],
+      "rules": [
+        {
+          "text": "Live fish may not be used as bait or possessed for use as bait — refer to waterbody exceptions",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Jessie Lake (49°11'19″N, 88°19'52″W)",
+      "names": [
+        "Jessie Lake"
+      ],
+      "rules": [
+        {
+          "text": "Dead Rainbow Smelt may be used as bait or possessed for use as bait — refer to waterbody exceptions",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Lake Helen (49°04'20″N, 88°16'17″W)",
+      "names": [
+        "Lake Helen"
+      ],
+      "rules": [
+        {
+          "text": "Dead Rainbow Smelt may be used as bait or possessed for use as bait — refer to waterbody exceptions",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Nipigon River",
+      "names": [
+        "Nipigon River"
+      ],
+      "rules": [
+        {
+          "text": "Dead Rainbow Smelt may be used as bait or possessed for use as bait — refer to waterbody exceptions",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
+    },
+    {
+      "section": "bait",
+      "waterbody": "Polly Lake (49°07'52″N, 88°15'58″W)",
+      "names": [
+        "Polly Lake"
+      ],
+      "rules": [
+        {
+          "text": "Dead Rainbow Smelt may be used as bait or possessed for use as bait — refer to waterbody exceptions",
+          "species": [
+            "all"
+          ],
+          "type": "gear",
+          "dates": null
+        }
+      ]
     }
   ],
   "errors": [
@@ -3901,7 +3986,6 @@
     "Coordinates copied exactly as published, including obvious source typos: Wolf River \"88°34′87″ W\" (87 seconds), Lac des Mille Lacs entry lake coordinates use ″ where ′ is expected (e.g. \"48°56″02″ N\").",
     "Lake Nipigon: the bullet \"Also including:\" and its 6 sub-bullets describe the waterbody, so they were appended to the waterbody text (and names) rather than treated as rules.",
     "Names: \"Shebandowan Lakes\" was expanded with \"Upper Shebandowan Lake\", \"Middle Shebandowan Lake\", \"Lower Shebandowan Lake\" for matching (page says only \"Shebandowan Lakes\"). The species entry \"from the Pigeon River to the Nipigon River, all tributaries lying downstream from Highway 61 and Highway 11/17...\" has no names (it covers unnamed tributaries).",
-    "Waterbody rule \"No possession of live Lake Trout or Brook Trout permitted\" (Lake Nipigon) is typed \"gear\" with species lake_trout and brook_trout.",
-    "Not transcribed (outside the three sections): \"Bait restrictions\" section; all of its waters (Arrow River, Jessie Lake, Lake Helen, Nipigon River, Polly Lake) already appear in waterbody exceptions."
+    "Waterbody rule \"No possession of live Lake Trout or Brook Trout permitted\" (Lake Nipigon) is typed \"gear\" with species lake_trout and brook_trout."
   ]
 }

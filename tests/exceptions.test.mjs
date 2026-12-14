@@ -74,3 +74,32 @@ test('zone exception files are valid and their dates parse', () => {
   }
   assert.deepEqual(problems, [], `Unparsed dates:\n${problems.join('\n')}`);
 });
+
+test('coordinates in a rule keep same-named lakes apart', async () => {
+  const { parseCoords, anchorCoord } = await import('../js/exceptions.js');
+  const [c] = parseCoords("Round Lake (46°46’34”N., 79°18’56”W.)");
+  assert.ok(Math.abs(c.lat - 46.776) < 0.001 && Math.abs(c.lon + 79.316) < 0.001);
+  assert.equal(anchorCoord({ waterbody: "Lake Simcoe, Lake Couchiching (44°39'51\" N, 79°22'34\" W)" }), null);
+  const data = { entries: [
+    { section: 'bait', waterbody: "Long Lake (45°49'48″N, 79°15'33″W)", names: ['Long Lake'], rules: [] },
+    { section: 'bait', waterbody: "Long Lake (45°51'04″N, 79°11'23″W)", names: ['Long Lake'], rules: [] },
+    { section: 'species', waterbody: 'Long Lake - Bruton Township', names: ['Long Lake'], rules: [] },
+  ] };
+  // At the first Long Lake: its own bait rule and the uncoordinated entry, not the other Long Lake 6 km away.
+  const here = matchEntries(data, ['Long Lake'], { lat: 45.8300, lon: -79.2592, areaHa: 40 });
+  assert.deepEqual(here.map((e) => e.waterbody.slice(0, 22)), ["Long Lake (45°49'48″N,", 'Long Lake - Bruton Tow']);
+  // A Long Lake far away gets neither bait rule.
+  assert.equal(matchEntries(data, ['Long Lake'], { lat: 44.0, lon: -77.0, areaHa: 40 }).length, 1);
+  // Without a location, name matching alone (all three).
+  assert.equal(matchEntries(data, ['Long Lake']).length, 3);
+});
+
+test('every bait entry has a gear rule for all species', async () => {
+  const fs = await import('node:fs');
+  for (const z of [5, 6, 7, 8, 10, 11, 15]) {
+    const d = JSON.parse(fs.readFileSync(new URL(`../data/exceptions/fmz-${z}.json`, import.meta.url)));
+    const bait = d.entries.filter((e) => e.section === 'bait');
+    assert.ok(bait.length, `fmz-${z} has bait entries`);
+    for (const e of bait) assert.ok(e.rules.every((r) => r.type === 'gear' && r.species.includes('all')), e.waterbody);
+  }
+});

@@ -5,7 +5,7 @@ Pick the fish you want to catch, then use your GPS, search for a lake or tap the
 | Panel | What you get | Source (live) |
 |---|---|---|
 | 📍 **Location** | Lake name and **Fisheries Management Zone** (FMZ 1–20) | Ontario LIO open data |
-| 📜 **Regulations** | Season status today (open, closed until a date, or catch-and-release only), Sport and Conservation licence limits, size and slot rules — plus **lake-specific rules**: waterbody exceptions, species exceptions and fish sanctuaries for the lake you're on, with closures checked against today's date | 2026 Ontario Fishing Regulations Summary (bundled) |
+| 📜 **Regulations** | Season status today (open, closed until a date, or catch-and-release only), Sport and Conservation licence limits, size and slot rules — plus **lake-specific rules**: waterbody exceptions, species exceptions, fish sanctuaries and bait restrictions (e.g. no live baitfish) for the lake you're on, with closures checked against today's date | 2026 Ontario Fishing Regulations Summary (bundled) |
 | 🏞️ **Lake info & stocking** | Area, max/mean depth, water clarity, cold/cool/warm type, whether MNR has recorded your fish in the lake, the lake's **stocking history**, and **nearby lakes stocked** with your fish | MNR Aquatic Resource Areas and MNR fish stocking data |
 | 🌤️ **Weather & feeding times** | Temperature, wind, barometric pressure and its trend, sunrise/sunset, moon phase, solunar major/minor periods and a 1–5★ fishing outlook | Open-Meteo, SunCalc |
 | 🎯 **Best spots** | Ranked spots on the depth chart, chosen by depth match for the season, drop-off steepness and wind direction | MNR bathymetry contours |
@@ -58,9 +58,8 @@ When the new summary comes out (usually in December), update the text, bump `yea
 
 ## Important limitations
 
-- **Lake rules are matched by lake name.** A lake that goes by another name, or a river where only one stretch has a rule, may need a manual check — the app shows the full official description of each matching rule so you can confirm it covers where you're standing. Rules for areas (counties, townships, "all waters of FMZ 19") are listed separately under *Area-wide rules*.
+- **Lake rules are matched by lake name, and by distance when the rule gives coordinates** (so one of Ontario's many "Long Lake"s doesn't pick up another's rules). A lake that goes by another name, or a river where only one stretch has a rule, may need a manual check — the app shows the full official description of each matching rule so you can confirm it covers where you're standing. Rules for areas (counties, townships, "all waters of FMZ 19") are listed separately under *Area-wide rules*.
 - In-season changes published as **fishing notices** are not tracked. Check https://www.ontario.ca/page/fishing-notices-and-updates.
-- "Bait restrictions"-only lists in a few northern zones (7, 8, 10) are noted in those files' `errors` but not yet matched.
 - Best spots is a heuristic built from MNR fish-habitat contours. It tells you where to start looking; it does not guarantee fish. Many inland lakes have no survey contours.
 - **Never use the depth data for navigation.**
 - Stocking data covers recreational stocking for roughly the last 10 years.

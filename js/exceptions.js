@@ -1,6 +1,7 @@
 // Lake- and river-specific rules: species exceptions, waterbody exceptions and fish sanctuaries.
 // Data lives in data/exceptions/fmz-N.json (one file per zone), transcribed verbatim from
-// the 2026 Ontario Fishing Regulations Summary. A lake is matched by name.
+// the 2026 Ontario Fishing Regulations Summary. A lake is matched by name, and by
+// distance when the rule gives the water's coordinates.
 
 import { seasonStatus, parseRanges } from './regs.js';
 
@@ -27,12 +28,57 @@ export function normName(s) {
     .trim();
 }
 
-/** Entries whose names match any of the lake's names. */
-export function matchEntries(data, lakeNames) {
+// "46°49'07″N, 79°16'15″W", "48°04′ N , 85°20′ W", "46°46’34”N., 79°18’56”W."
+const COORD = /(\d{2})°\s*(\d{1,2}(?:\.\d+)?)(?:\s*['′’]\s*(?:(\d{1,2}(?:\.\d+)?)\s*(?:["″”]|'')?)?)?\s*N\.?\s*,?\s*(\d{2,3})°\s*(\d{1,2}(?:\.\d+)?)(?:\s*['′’]\s*(?:(\d{1,2}(?:\.\d+)?)\s*(?:["″”]|'')?)?)?\s*W/g;
+
+/** All coordinates written in a waterbody description, as { lat, lon, index }. */
+export function parseCoords(text) {
+  const out = [];
+  for (const m of String(text || '').matchAll(COORD)) {
+    const lat = Number(m[1]) + Number(m[2]) / 60 + Number(m[3] || 0) / 3600;
+    const lon = -(Number(m[4]) + Number(m[5]) / 60 + Number(m[6] || 0) / 3600);
+    out.push({ lat, lon, index: m.index });
+  }
+  return out;
+}
+
+/**
+ * The coordinate that pins down this entry's own water, or null.
+ * Only when there is exactly one coordinate and it follows the leading name
+ * (so "Lake Simcoe, Lake Couchiching (44°39′N…)" is NOT pinned to Couchiching's spot).
+ */
+export function anchorCoord(entry) {
+  const cs = parseCoords(entry.waterbody);
+  if (cs.length !== 1) return null;
+  const before = entry.waterbody.slice(0, cs[0].index);
+  if (/,|\band\b|—| - /.test(before.replace(/\([^)]*$/, ''))) return null;
+  return cs[0];
+}
+
+function distKm(a, b) {
+  const R = 6371; const r = Math.PI / 180;
+  const x = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lon - a.lon) * r) / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(x));
+}
+
+/**
+ * Entries whose names match any of the lake's names. When an entry gives the
+ * coordinates of its water and we know where the angler is, it must also be nearby —
+ * Ontario has hundreds of "Long Lake"s and "Pine Lake"s.
+ * @param where { lat, lon, areaHa } optional
+ */
+export function matchEntries(data, lakeNames, where = null) {
   if (!data?.entries) return [];
   const wanted = new Set(lakeNames.filter(Boolean).map(normName).filter(Boolean));
   if (!wanted.size) return [];
-  return data.entries.filter((e) => (e.names || []).some((n) => wanted.has(normName(n))));
+  // Allow for the lake's size: about its radius plus 3 km of slack for coordinate rounding.
+  const maxKm = where ? 3 + Math.sqrt(((where.areaHa || 0) * 0.01) / Math.PI) * 1.5 : null;
+  return data.entries.filter((e) => {
+    if (!(e.names || []).some((n) => wanted.has(normName(n)))) return false;
+    if (!where) return true;
+    const c = anchorCoord(e);
+    return !c || distKm(where, c) <= maxKm;
+  });
 }
 
 /**
@@ -90,8 +136,10 @@ export function evaluate(entries, speciesKey, date = new Date()) {
     relevant.push({ waterbody: e.waterbody, section: e.section, rules: evaluated });
   }
   // Drop bare cross-references ("X - refer to waterbody exceptions") when the real entry matched too.
-  const hasReal = relevant.some((e) => !/refer to waterbody exceptions/i.test(e.waterbody));
-  out.entries = hasReal ? relevant.filter((e) => !/refer to waterbody exceptions/i.test(e.waterbody)) : relevant;
+  // Bait entries keep their rule (it may not be repeated in the waterbody entry).
+  const isRef = (e) => e.section !== 'bait' && /refer to waterbody exceptions/i.test(e.waterbody);
+  const hasReal = relevant.some((e) => !isRef(e));
+  out.entries = hasReal ? relevant.filter((e) => !isRef(e)) : relevant;
 
   const withSeason = out.entries.filter((e) => e.rules.some((r) => r.type === 'season' && r.status && r.status.status !== 'unknown'));
   out.ambiguous = withSeason.length > 1;
